@@ -57,22 +57,31 @@ of them change them. Each change runs only after your explicit yes in the conver
 - **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
   Instagram post; copy a campaign; create lead forms, audiences, pixels, conversion tags,
   conversion actions and promotions; upload images, videos and documents to an ad account.
-  New campaigns are created paused. Turning a campaign or ad on makes it run publicly.
+  New campaigns are created paused. Turning a campaign or ad on makes it run publicly, and an
+  ad added to a campaign that is already running starts running straight away.
 - **Send:** send a customer list to LinkedIn or Pinterest to build an audience, CRM stages to
   LinkedIn's conversion tracking, a test lead to a Pinterest or TikTok lead form, and your
   feedback to the Adneuron team.
-- **Delete:** remove campaigns, ad groups, ad sets, ads, campaign groups, asset groups,
-  promotions, conversion actions and conversion goals, and remove keywords, negative keywords
-  and targeting. Removing a campaign, ad group or ad is permanent on Google, TikTok and
-  LinkedIn. Meta, Amazon and Pinterest archive instead: the object can't be turned back on but
-  keeps its results in reports. On Meta you can ask to delete permanently. A Google conversion
-  action is archived; a Pinterest promotion is deleted permanently.
+- **Delete:** remove campaigns, campaign groups, ad groups, ad sets, ads, asset groups,
+  promotions, conversion actions and custom conversion goals; delete a Google shared negative
+  keyword list; archive LinkedIn and Pinterest lead forms and LinkedIn campaigns; and remove keywords, negative
+  keywords and targeting.
+  - Google, TikTok and LinkedIn: removing a campaign, ad group or ad is permanent; it can't be
+    turned back on. Removing a Google asset group, deleting a custom conversion goal and
+    deleting a shared negative keyword list are permanent too. On Google and LinkedIn, past
+    results stay in reports.
+  - Meta, Amazon and Pinterest archive instead: the object can't be turned back on, and it
+    keeps its results in reports. On Meta you can ask to delete permanently. A Pinterest
+    promotion is deleted permanently.
+  - A removed Google conversion action is archived and can be turned back on, if Google
+    allows it.
 - **Pay:** no tool makes a payment or charges you. Turning a campaign on, raising a budget or
   changing bids lets the ad platform spend more from your own ad account, billed by that
-  platform.
+  platform. An Amazon budget rule raises a budget later, on its schedule or event, without
+  asking again.
 - **Change access:** link or unlink a Google Merchant Center account to a Google Ads account,
-  and start connecting a new ad account to Adneuron through its sign-in. No tool changes who
-  can use your ad accounts or your Adneuron workspace.
+  and give you a link to connect another ad account, which you finish on the platform's own
+  sign-in page. No tool changes who can use your ad accounts or your Adneuron workspace.
 
 Reports, lookups, suggestions and waste checks change nothing.
 
