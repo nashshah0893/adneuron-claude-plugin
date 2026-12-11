@@ -49,6 +49,33 @@ New campaigns are created paused; turning one on is a separate change you confir
 media creates no ad. Adding the plugin grants no authority to change anything, and
 Adneuron's own checks (permissions, account access, availability) still apply to every change.
 
+## What the server's tools can do
+
+The plugin connects to Adneuron's hosted server. Its tools read your ad accounts, and some
+of them change them. Each change runs only after your explicit yes in the conversation.
+
+- **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
+  Instagram post; copy a campaign; create lead forms, audiences, pixels, conversion tags,
+  conversion actions and promotions; upload images, videos and documents to an ad account.
+  New campaigns are created paused. Turning a campaign or ad on makes it run publicly.
+- **Send:** send a customer list to LinkedIn or Pinterest to build an audience, CRM stages to
+  LinkedIn's conversion tracking, a test lead to a Pinterest or TikTok lead form, and your
+  feedback to the Adneuron team.
+- **Delete:** remove campaigns, ad groups, ad sets, ads, campaign groups, asset groups,
+  promotions, conversion actions and conversion goals, and remove keywords, negative keywords
+  and targeting. Removing a campaign, ad group or ad is permanent on Google, TikTok and
+  LinkedIn. Meta, Amazon and Pinterest archive instead: the object can't be turned back on but
+  keeps its results in reports. On Meta you can ask to delete permanently. A Google conversion
+  action is archived; a Pinterest promotion is deleted permanently.
+- **Pay:** no tool makes a payment or charges you. Turning a campaign on, raising a budget or
+  changing bids lets the ad platform spend more from your own ad account, billed by that
+  platform.
+- **Change access:** link or unlink a Google Merchant Center account to a Google Ads account,
+  and start connecting a new ad account to Adneuron through its sign-in. No tool changes who
+  can use your ad accounts or your Adneuron workspace.
+
+Reports, lookups, suggestions and waste checks change nothing.
+
 ## Usage, privacy and support
 
 Use `get_usage` for current limits and usage; see [plans](https://adneuron.ai/pricing).

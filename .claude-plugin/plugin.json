@@ -1,7 +1,7 @@
 {
   "name": "adneuron",
   "displayName": "Adneuron Ads Agent",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Ads on Google, Meta (Facebook and Instagram), LinkedIn, Amazon, TikTok and Pinterest in Claude: reporting, diagnosis, budget review, waste checks, keyword planning, media, and campaign creation and management, with every change shown first and made only after your explicit yes.",
   "author": {
     "name": "Adneuron"
