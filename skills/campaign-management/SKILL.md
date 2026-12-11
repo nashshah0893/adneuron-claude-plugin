@@ -1,11 +1,11 @@
 ---
 name: campaign-management
-description: Guides changes the user asks for on existing Google Ads and Meta Ads campaigns with AdNeuron — pause or resume, budgets, bids, names, dates, targeting, keywords, ads and removal. Shows the exact change and gets the user's explicit yes before any change.
+description: Guides changes the user asks for on existing Google Ads and Meta Ads campaigns with Adneuron — pause or resume, budgets, bids, names, dates, targeting, keywords, ads and removal. Shows the exact change and gets the user's explicit yes before any change.
 ---
 
 # Change an existing campaign
 
-Read `references/adneuron-rules.md`. This skill guides a change the user asked for; it never
+Read the Adneuron working rules in this skill's references folder. This skill guides a change the user asked for; it never
 supplies spend authority and makes no change on its own.
 
 ## Find the right object and tool
@@ -14,9 +14,9 @@ supplies spend authority and makes no change on its own.
    the platform's live lists (`list_google_campaigns`, `list_google_ad_groups`,
    `list_meta_campaigns`, `list_meta_ad_sets`, `list_meta_ads`). Don't pick the first similar
    name; ask only if the user's choice is ambiguous.
-2. Pick the tool that matches the change. AdNeuron's tools are named by what they do — for
-   example `pause_*`/`resume_*` for on/off, `update_*` for budgets, settings, targeting, keywords
-   and ads, `remove_*` for removal. Use the tool list the server provides and read its
+2. Pick the tool that matches the change. Adneuron's tools are named by what they do — for
+   example the pause and resume tools for on/off, the update tools for budgets, settings,
+   targeting, keywords and ads, and the remove tools for removal. Use the tool list the server provides and read its
    description; it says what to show the user and which current values to pass.
 3. If no tool covers the change, say so plainly and explain where to make it in Google Ads or
    Meta Ads Manager. Don't substitute a different change.
@@ -40,7 +40,7 @@ supplies spend authority and makes no change on its own.
 ## Do not
 
 - Don't change several objects in one step unless the tool says it does; one object per call.
-- Don't apply an AdNeuron finding or your own suggestion without the user asking for that
+- Don't apply an Adneuron finding or your own suggestion without the user asking for that
   exact change.
 - Don't remove anything the user didn't name. For Meta "delete", ask whether to archive or
   delete permanently. Google removal is permanent.

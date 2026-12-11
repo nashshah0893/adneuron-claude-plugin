@@ -1,11 +1,11 @@
 ---
 name: performance-diagnosis
-description: Investigates changes in Google Ads or Meta Ads performance with AdNeuron, including spend, clicks, selected outcomes, pixel activity, ad-set learning and creative evidence. Use for why-results-changed or troubleshooting questions.
+description: Investigates changes in Google Ads or Meta Ads performance with Adneuron, including spend, clicks, selected outcomes, pixel activity, ad-set learning and creative evidence. Use for why-results-changed or troubleshooting questions.
 ---
 
 # Performance diagnosis
 
-Read `references/adneuron-rules.md` first. Separate observations, missing evidence and hypotheses.
+Read the Adneuron working rules in this skill's references folder first. Separate observations, missing evidence and hypotheses.
 
 ## Start with the change
 

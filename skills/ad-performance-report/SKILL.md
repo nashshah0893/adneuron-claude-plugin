@@ -1,11 +1,11 @@
 ---
 name: ad-performance-report
-description: Reports Google Ads and Meta Ads results with AdNeuron. Use for ad performance summaries, campaign results, top campaigns and platform comparisons. Keeps accounts, currencies, selected outcomes and incomplete data explicit.
+description: Reports Google Ads and Meta Ads results with Adneuron. Use for ad performance summaries, campaign results, top campaigns and platform comparisons. Keeps accounts, currencies, selected outcomes and incomplete data explicit.
 ---
 
 # Ad performance report
 
-Read `references/adneuron-rules.md` and follow it throughout.
+Read the Adneuron working rules in this skill's references folder and follow them throughout.
 
 ## Workflow
 

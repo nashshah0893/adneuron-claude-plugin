@@ -1,10 +1,10 @@
 {
   "name": "adneuron",
-  "version": "0.4.2",
+  "displayName": "Adneuron Ads Agent",
+  "version": "0.4.3",
   "description": "Google Ads and Meta Ads in Claude: reporting, diagnosis, budget review, keyword planning, media, and campaign creation and management, with every change shown first and made only after your explicit yes.",
   "author": {
-    "name": "AdNeuron.ai",
-    "url": "https://adneuron.ai"
+    "name": "Adneuron"
   },
   "homepage": "https://adneuron.ai",
   "license": "MIT",
@@ -12,11 +12,15 @@
     "advertising",
     "google-ads",
     "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "campaigns",
+    "paid-media",
     "marketing",
     "ppc",
     "budgets",
-    "keywords"
+    "keywords",
+    "reporting"
   ],
-  "privacyPolicyUrl": "https://adneuron.ai/privacy",
-  "repository": "https://github.com/nashshah0893/adneuron-claude-plugin"
+  "privacyPolicyUrl": "https://adneuron.ai/privacy"
 }
