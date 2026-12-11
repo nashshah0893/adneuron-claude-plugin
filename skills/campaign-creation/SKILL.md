@@ -20,11 +20,11 @@ Read `references/adneuron-rules.md`. Follow the server's current tools and each 
 ## Draft
 
 1. Draft the campaign from the user's brief: name, budget and currency, schedule, locations and
-   audience, keywords (Google Search) or targeting (Meta), ads and copy, destination URL.
+   audience, keywords (Google Search) or targeting (Meta), ads and copy, landing page.
    Label what you suggested and why.
 2. Look up IDs with the server's tools: locations and targeting searches, Meta Pages,
    Instagram accounts, pixels, audiences, and images or videos already in the account. Never
-   invent an ID, hash or link.
+   invent an ID or hash.
 3. For new images or videos, use the `campaign-media` skill first.
 4. Say any default the user hasn't seen. For example, if no location is given, Google may
    default to the United States: say so before asking for the yes.

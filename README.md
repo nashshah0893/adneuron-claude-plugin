@@ -5,12 +5,6 @@ workflows for reporting, diagnosis, budget review, keyword planning, campaign cr
 media and explicitly confirmed campaign management. Actual operations depend on the connected
 account, permissions and live Adneuron availability; a listed tool does not enable every format.
 
-## Get started
-
-In Claude, open Customize, then Plugins, find Adneuron and add it. The first time Claude uses
-Adneuron you sign in to Adneuron and approve access; your ad accounts connect through Google's
-or Meta's own sign-in page, so never type sign-in details into the chat.
-
 ## Requirements
 
 - An Adneuron account and a connected Google Ads or Meta Ads account for native operations.
@@ -39,7 +33,7 @@ actual dates, attribution and provisional periods remain visible.
 Reporting is not permission to change an account. Before any change, Claude shows exactly what
 will change (current and new values, in the account currency) and waits for your explicit yes.
 New campaigns are created paused; turning one on is a separate change you confirm. Uploading
-media creates no ad. Installing the plugin grants no authority to change anything, and
+media creates no ad. Adding the plugin grants no authority to change anything, and
 Adneuron's own checks (permissions, account access, availability) still apply to every change.
 
 ## Usage, privacy and support
@@ -48,7 +42,7 @@ Use `get_usage` for current limits and usage; see [plans](https://adneuron.ai/pr
 Adneuron calls can count toward your plan. Reuse results while following necessary continuation
 and recovery; do not bypass a limit or retry an ambiguous write.
 
-The MCP connection sends requests to Adneuron's hosted service. Confirmed operations can involve
+The plugin sends requests to Adneuron's hosted service. Confirmed operations can involve
 Google/Meta, including selected media uploads. Account results and previews enter your Claude
 conversation; the user's selected media may be retained/processed as described in Adneuron's
 [privacy policy](https://adneuron.ai/privacy). Never transfer account data to unrelated services

@@ -13,10 +13,9 @@ ad on are separate steps. Say which one is about to happen before it happens.
 1. Resolve the account and what the media is for (platform, ad format, placement or role).
 2. Offer images and videos already in the account first, using the server's library tools
    (for example `discover_meta_assets` or `list_google_image_library`).
-3. For new media, follow the upload tool's description for what it accepts: an existing asset
-   ID, a public link, or a file the user attached. If you can't pass the user's file, ask for a
-   public link shared as "anyone with the link" or offer an account image. Never invent a hash,
-   asset ID or link, and never pass a path on the user's computer.
+3. For new media, follow the upload tool's description for what it accepts, such as an existing
+   asset ID or media the user attached. If you can't pass the user's media, ask for another form
+   the tool accepts or offer an account image. Never invent a hash or asset ID.
 4. When the upload tool offers a check-only mode, use it first to measure size and format and
    preview the media. Compare it with the platform's guidance for the intended placement and
    tell the user about any mismatch. Offer an edited version only if the user agrees.
