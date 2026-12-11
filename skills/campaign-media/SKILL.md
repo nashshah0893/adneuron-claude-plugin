@@ -34,7 +34,7 @@ ad on are separate steps. Say which one is about to happen before it happens.
 
 - Uploading attaches nothing. Adding media to a campaign or ad is a separate change: show the
   exact campaign, ad and media, get the user's yes, then use the matching tool (for example
-  `update_google_ad_assets`, an `add_*_ad` tool or `update_meta_ad`). New ads start paused
+  `update_google_ad_assets`, the matching add-ad tool or `update_meta_ad`). New ads start paused
   unless the tool says otherwise.
 - A whole new campaign belongs in the `campaign-creation` skill; changes to existing ads belong
   in `campaign-management`.

@@ -15,8 +15,8 @@ supplies spend authority and makes no change on its own.
    `list_meta_campaigns`, `list_meta_ad_sets`, `list_meta_ads`). Don't pick the first similar
    name; ask only if the user's choice is ambiguous.
 2. Pick the tool that matches the change. Adneuron's tools are named by what they do — for
-   example `pause_*`/`resume_*` for on/off, `update_*` for budgets, settings, targeting, keywords
-   and ads, `remove_*` for removal. Use the tool list the server provides and read its
+   example the pause and resume tools for on/off, the update tools for budgets, settings,
+   targeting, keywords and ads, and the remove tools for removal. Use the tool list the server provides and read its
    description; it says what to show the user and which current values to pass.
 3. If no tool covers the change, say so plainly and explain where to make it in Google Ads or
    Meta Ads Manager. Don't substitute a different change.
