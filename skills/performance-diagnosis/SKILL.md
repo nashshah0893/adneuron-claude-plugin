@@ -1,6 +1,6 @@
 ---
 name: performance-diagnosis
-description: Investigates changes in Google Ads or Meta Ads performance with Adneuron, including spend, clicks, selected outcomes, pixel activity, ad-set learning and creative evidence. Use for why-results-changed or troubleshooting questions.
+description: Investigates changes in ad performance on Google, Meta (Facebook and Instagram), LinkedIn, Amazon, TikTok and Pinterest with Adneuron, including spend, clicks, selected outcomes, pixel activity, ad-set learning and creative evidence. Use for why-results-changed or troubleshooting questions.
 ---
 
 # Performance diagnosis
@@ -11,8 +11,10 @@ Read the Adneuron working rules in this skill's references folder first. Separat
 
 1. Resolve the selected account, intended result and requested dates. Choose a tool that supports
    that scope; disclose limitations instead of translating yesterday into a week automatically.
-2. `explain_change` supports CTR, ROAS, spend, conversions, impressions and clicks, over its
-   current 7/30/60/90-day equal completed-day windows. Use only an applicable returned metric.
+2. `explain_change` compares a metric (such as spend, clicks, CTR, CPC, CPM, conversions,
+   conversion rate or ROAS; reach, frequency and lead metrics for some platforms) against the
+   previous period of the same length or a period the user names. Read its schema for the
+   current list, and use only an applicable returned metric.
    For CPA/CPC, obtain compatible spend and the exact result/click counts; a missing outcome or
    zero denominator keeps the ratio unavailable. Do not compare different populations/windows.
 3. Read the tool's source/freshness/coverage and compare the actual returned windows. A recent
@@ -31,6 +33,10 @@ Read the Adneuron working rules in this skill's references folder first. Separat
 | What does Meta ad performance show? | `analyze_meta_ad_performance`: inspect actual `status`, `complete`, `page_complete`, `next_cursor` and `source_errors`; no separate readiness/coverage verdict is returned |
 | Is fatigue evidence available? | `detect_meta_creative_fatigue`; missing/unsupported diagnostics remain unavailable |
 | Google query, targeting or review issue | `analyze_google_search_terms`, `get_google_campaign_targeting` or `get_google_ad_policy_violations`, as relevant |
+| Who LinkedIn reached and who acted | `get_linkedin_audience_insights` |
+| Tired ads on TikTok or Pinterest | `detect_tiktok_creative_fatigue`, `detect_pinterest_creative_fatigue` |
+| Pinterest website events | `get_pinterest_conversion_tag_stats` |
+| Amazon searches, placements or a budget running out | `get_amazon_search_terms`, `get_amazon_placement_performance`, `get_amazon_budget_usage` |
 
 Do not run this table as a checklist or inspect every ad set automatically. Listed tools or
 formats may be gated; follow unavailable, reconnect, partial and pending responses honestly.
