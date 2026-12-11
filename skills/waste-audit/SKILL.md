@@ -1,44 +1,47 @@
 ---
 name: waste-audit
-description: Reviews Adneuron's stored open workspace waste findings and data-health evidence. Use for suspected wasted spend or connection health. The legacy findings list does not establish a requested period, affected account or verified monetary loss.
+description: Finds ad money that isn't working with Adneuron: the waste checks for Meta (Facebook and Instagram), LinkedIn and Pinterest, the stored waste findings, and pointers for Google, Amazon and TikTok, plus connection health. Use for suspected wasted spend, an account audit or connection health. Suggests fixes; makes no change without the user's yes.
 ---
 
 # Waste and data-health review
 
 Read the Adneuron working rules in this skill's references folder first.
 
-## What the current findings tool establishes
+## Choose the check
 
-`scan_for_waste` returns at most 100 open workspace findings, ordered by its stored estimate,
-without a continuation cursor. Although it accepts `lookback_days` and echoes `period_days`,
-its current query does not filter findings by that period. Do not describe these rows as this
-week's/month's waste or a completed audit of the requested dates. `created_at` dates the finding
-record; it does not establish when the underlying spend happened.
+| Question | Tool |
+|---|---|
+| Waste on Facebook or Instagram | `find_meta_waste`; product-level questions: `find_meta_catalog_waste` |
+| Waste on LinkedIn | `find_linkedin_waste` |
+| Waste on Pinterest | `find_pinterest_waste` |
+| The workspace's stored findings | `scan_for_waste` |
+| Google: searches that spend without results | `analyze_google_search_terms`, `analyze_google_pmax_search_terms` |
+| Amazon: search terms and targets that cost without sales | `get_amazon_search_terms`, `get_amazon_target_performance` |
+| TikTok: tired ads and budget split | `detect_tiktok_creative_fatigue`, `optimize_tiktok_budget` |
+| Is the data fresh and the connection working? | `get_platform_connection_health` |
 
-The response includes finding identifiers, type, severity, title, description, status, creation
-time and a legacy estimate field. It does not provide structured account/campaign identifiers,
-source evidence or a verified currency for each finding. A name in a title/description is a
-clue, not a verified account association. Never attribute a row to the selected account merely
-because the user selected it or a description sounds relevant.
+The Meta, LinkedIn and Pinterest checks read the account's own results. With no account given they return one
+line per account of that platform: let the user pick one. Show their display as it is, then
+the fix choices, and follow `next_step`. Pass the user's target cost per result or ROAS only when
+they gave one; never assume a target.
 
-## Workflow
+## Stored findings (`scan_for_waste`)
 
-1. State the limitation before presenting results: these are open workspace findings, with the
-   requested period and account attribution unverified. Show only returned fields. The 100-row
-   bound means the response is not an exhaustive inventory when more findings may exist.
-2. If the user asked for an account/date-specific assessment, offer a separately supported
-   scoped performance/query read for that selected account and date range. Keep that evidence
-   separate; it does not retroactively prove a stored finding's identity, period or cause.
-3. When freshness/access is in question, `get_platform_connection_health` checks stored
-   connection/sync data. It does not verify events, all reporting history or the findings' dates.
-4. No findings means none returned. It does not prove the account is waste-free, the detector
-   ran, or a sync will necessarily create findings. Follow any supported refresh guidance.
-5. Present a concise table of the available title/type, severity, record date and status, plus
-   limitations and one useful next check. Do not invent evidence, account labels or campaign IDs.
-6. Do not treat `estimated_waste_usd` as proof of USD, a compatible currency, a requested-period
-   loss or actual recoverable savings. By default withhold monetary-loss totals until scope,
-   currency and evidence are independently established. If the user requests raw fields, retain
-   the source field name and explicitly label its currency/period/evidence as unverified.
-7. A detector suggestion is not a measured cause or executable plan. Present findings as
-   suggestions. An audit request is not a request to change the account; any change follows
-   the user's explicit request through the `campaign-management` skill.
+- Findings come from the last waste scan, which runs when the user presses Scan now on
+  Adneuron's Opportunities page after a sync. If none appear, ask the user to run that scan. A
+  sample workspace has no live scan.
+- An empty list is not proof that no waste exists. A finding without a money figure is not
+  estimated: say so, never that nothing was wasted.
+- Findings are grouped by currency, each currency highest first; never rank or add amounts
+  across currencies. At most 100 are listed: when the reply says the list is cut short, say so.
+- A finding's account, campaign or period is only what the finding itself shows; don't attach it
+  to the selected account because a name sounds relevant.
+
+## Present
+
+1. Lead with the money at stake and what it is based on: account, currency, dates and the
+   check that found it.
+2. Show a compact table of findings with their severity and the suggested fix, keeping unknowns
+   visible.
+3. A finding is a suggestion, not a measured cause. Never apply a fix on your own. If the user
+   wants one, follow `campaign-management`: show the exact change, get their yes, make one call.

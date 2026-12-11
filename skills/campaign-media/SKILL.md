@@ -1,6 +1,6 @@
 ---
 name: campaign-media
-description: Helps the user choose, check and upload images and videos for Google Ads and Meta Ads with Adneuron, and use them in ads. Shows exactly what will be uploaded and gets the user's explicit yes first. Uploading alone creates no ad.
+description: Helps the user choose, check and upload images and videos for ads on Google, Meta (Facebook and Instagram), LinkedIn, Amazon, TikTok and Pinterest with Adneuron, and use them in ads. Shows exactly what will be uploaded and gets the user's explicit yes first. Uploading alone creates no ad.
 ---
 
 # Campaign images and videos
@@ -11,8 +11,10 @@ ad on are separate steps. Say which one is about to happen before it happens.
 ## Choose media
 
 1. Resolve the account and what the media is for (platform, ad format, placement or role).
-2. Offer images and videos already in the account first, using the server's library tools
-   (for example `discover_meta_assets` or `list_google_image_library`).
+2. Offer images and videos already in the account first, using the platform's library tools
+   (for example `discover_meta_assets`, `list_google_image_library`,
+   `list_linkedin_image_library`, `list_amazon_assets`, `list_tiktok_video_library` or
+   `list_pinterest_image_library`).
 3. For new media, follow the upload tool's description for what it accepts, such as an existing
    asset ID or media the user attached. If you can't pass the user's media, ask for another form
    the tool accepts or offer an account image. Never invent a hash or asset ID.
@@ -21,6 +23,13 @@ ad on are separate steps. Say which one is about to happen before it happens.
    tell the user about any mismatch. Offer an edited version only if the user agrees.
 
 ## Upload
+
+Each platform has its own upload tools: `upload_google_images`, `upload_meta_images`,
+`upload_linkedin_images`, `upload_linkedin_video`, `upload_linkedin_document`,
+`upload_amazon_images`, `upload_amazon_video`, `upload_tiktok_images`, `upload_tiktok_video`,
+`upload_pinterest_images` and `upload_pinterest_video`. Amazon uploads declare whether the media
+shows an AI-generated person or voice: ask the user. A TikTok video ad also needs a cover image
+of the same shape.
 
 1. Show the account and the exact files and their roles, and get the user's explicit yes.
 2. Call the upload tool once. Report each item separately: uploaded (with its ID), failed (with

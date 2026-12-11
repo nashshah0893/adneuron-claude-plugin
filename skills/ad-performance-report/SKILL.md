@@ -1,11 +1,13 @@
 ---
 name: ad-performance-report
-description: Reports Google Ads and Meta Ads results with Adneuron. Use for ad performance summaries, campaign results, top campaigns and platform comparisons. Keeps accounts, currencies, selected outcomes and incomplete data explicit.
+description: Reports ad results across Google, Meta (Facebook and Instagram), LinkedIn, Amazon, TikTok and Pinterest with Adneuron. Use for ad performance summaries, campaign results, top campaigns and platform comparisons. Keeps accounts, currencies, selected outcomes and incomplete data explicit.
 ---
 
 # Ad performance report
 
 Read the Adneuron working rules in this skill's references folder and follow them throughout.
+For a platform's own reports and words, use that platform's skill too (for example `linkedin-ads`
+or `amazon-ads`).
 
 ## Workflow
 
@@ -18,14 +20,15 @@ Read the Adneuron working rules in this skill's references folder and follow the
    |---|---|
    | Overall account/workspace results | `get_performance_summary` |
    | Requested campaign ranking | `list_top_performers` |
-   | Google versus Meta observations | `compare_platforms` |
+   | Platforms side by side | `compare_platforms` |
    | Campaign results for one account | `get_campaign_performance` (account and dates; optional campaign filter) |
    | Ad-set/ad-group results | `get_ad_set_performance` (account and dates; optional campaign filter) |
    | Ad results | `get_ad_performance` (account and dates; optional campaign/ad-set filters) |
    | Cheapest cost per result | the three tools above with `sort_by: cost_per_result` (on Meta, name the `result_event`) |
-   | One Meta campaign in full | `get_meta_campaign_details` |
-   | One Google campaign's settings and results | `get_google_campaign_details`, then `list_google_ad_groups` for its ad groups |
+   | One campaign in full | the platform's details tool: `get_google_campaign_details`, `get_meta_campaign_details`, `get_linkedin_campaign_group_details`, `get_amazon_campaign_details`, `get_tiktok_campaign_details` or `get_pinterest_campaign_details` |
    | Meta ads and their creatives | `list_meta_ads` with `include_creative` |
+   | Video results on TikTok, Pin clicks and saves on Pinterest | `get_tiktok_ad_performance`, `get_pinterest_ad_performance` |
+   | Amazon sales, ACOS and TACOS | `get_amazon_total_sales`, `get_amazon_tacos` and the other Amazon reports in `amazon-ads` |
 
    Resolve targets using the lists/reports and the ID type each tool accepts. Do not assume a
    native campaign ID works everywhere or force sync when the selected tool supports live reads.
