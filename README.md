@@ -52,29 +52,32 @@ Adneuron's own checks (permissions, account access, availability) still apply to
 ## What the server's tools can do
 
 The plugin connects to Adneuron's hosted server. Its tools read your ad accounts, and some
-of them change them. Each change runs only after your explicit yes in the conversation.
+of them change them. Claude asks for your explicit yes before each change; the server can't
+see that yes itself.
 
 - **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
   Instagram post; copy a campaign; create lead forms, audiences, pixels, conversion tags,
   conversion actions and promotions; upload images, videos and documents to an ad account.
-  New campaigns are created paused. Turning a campaign or ad on makes it run publicly, and an
-  ad added to a campaign that is already running starts running straight away.
+  New campaigns and copies are created paused, and turning one on makes it run publicly. An ad
+  added to a campaign that's already running can start showing as soon as the platform
+  approves it.
+- **Change:** budgets, bids, targeting, keywords, schedules, settings and on/off status of
+  campaigns, ad groups, ad sets and ads; apply or dismiss Google's recommendations.
 - **Send:** send a customer list to LinkedIn or Pinterest to build an audience, CRM stages to
-  LinkedIn's conversion tracking, a test lead to a Pinterest or TikTok lead form, and your
-  feedback to the Adneuron team.
+  LinkedIn's conversion tracking, a test lead to a Pinterest or TikTok lead form, a request to
+  a LinkedIn member to approve sponsoring their post, and your feedback to the Adneuron team.
 - **Delete:** remove campaigns, campaign groups, ad groups, ad sets, ads, asset groups,
   promotions, conversion actions and custom conversion goals; delete a Google shared negative
-  keyword list; archive LinkedIn and Pinterest lead forms and LinkedIn campaigns; and remove keywords, negative
-  keywords and targeting.
-  - Google, TikTok and LinkedIn: removing a campaign, ad group or ad is permanent; it can't be
-    turned back on. Removing a Google asset group, deleting a custom conversion goal and
-    deleting a shared negative keyword list are permanent too. On Google and LinkedIn, past
-    results stay in reports.
-  - Meta, Amazon and Pinterest archive instead: the object can't be turned back on, and it
-    keeps its results in reports. On Meta you can ask to delete permanently. A Pinterest
-    promotion is deleted permanently.
-  - A removed Google conversion action is archived and can be turned back on, if Google
-    allows it.
+  keyword list; archive LinkedIn and Pinterest lead forms and LinkedIn campaigns; and remove
+  keywords, negative keywords and targeting.
+  - Removing a campaign, ad group or ad can't be undone on any platform. Google, TikTok and
+    LinkedIn remove it; on Google and LinkedIn its past results stay in reports. Amazon and
+    Pinterest archive it permanently (a Pinterest draft is deleted). Meta archives it by
+    default, keeping its results in reports, or deletes it permanently when you ask.
+  - Removing a Google asset group, and deleting a Google custom conversion goal, a shared
+    negative keyword list or a Pinterest promotion, is permanent. A removed Google conversion
+    action is archived and can be turned back on, if Google allows it. A conversion action or
+    goal held in a Google manager account affects every account that uses it.
 - **Pay:** no tool makes a payment or charges you. Turning a campaign on, raising a budget or
   changing bids lets the ad platform spend more from your own ad account, billed by that
   platform. An Amazon budget rule raises a budget later, on its schedule or event, without
