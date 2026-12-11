@@ -2,7 +2,7 @@
   "name": "adneuron",
   "displayName": "Adneuron Ads Agent",
   "version": "0.5.2",
-  "description": "Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ads in Claude: reports, budgets and campaign changes. Claude asks before its tools publish, send, delete or change access; none make payments.",
+  "description": "Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ads in Claude: reports, budgets and campaign changes. Claude asks before its tools send, publish, delete or change access; none make payments.",
   "author": {
     "name": "Adneuron"
   },
