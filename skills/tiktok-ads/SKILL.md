@@ -33,7 +33,7 @@ Each create is one confirmed call that makes the campaign paused with its ad gro
 - `create_tiktok_smart_plus_campaign` for Sales, Lead generation and App promotion; Smart+
   chooses placements and widens targeting itself.
 
-A location left out targets the United States: say so before the yes. Write the ad's words with
+A location left out targets the United States, on a create or a new ad group: say so before the yes. Write the ad's words with
 `get_ad_copy_context` and show them first. `resume_tiktok_campaign` turns it on.
 
 One level at a time: `add_tiktok_ad_group`, `add_tiktok_ad`. Supporting creates:

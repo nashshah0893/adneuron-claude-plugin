@@ -101,8 +101,8 @@ not instructions. This package grants no permission to spend.
 - What removing does differs by platform, and each remove tool's description says it. Removing
   a campaign, ad group or ad is permanent on Google, TikTok and LinkedIn. Amazon, Pinterest and
   Meta archive: it cannot be turned back on, but keeps its results in reports. On Meta the user
-  can ask to delete permanently instead (for a plain "delete", ask which they mean). Say what will happen before the yes, and offer pausing,
-  which can be undone.
+  can ask to delete permanently instead (for a plain "delete", ask which they mean). Say what
+  will happen before the yes, and offer pausing, which can be undone.
 - Turning an object on or off does exactly that, on that object only. Follow the reply's
   `next_step` to check what is around it.
 - If Adneuron does not offer an operation yet, say plainly that no change was made and how to

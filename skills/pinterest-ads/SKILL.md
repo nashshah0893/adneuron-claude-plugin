@@ -38,7 +38,7 @@ Each create is one confirmed call that makes the campaign paused with its ad gro
 `create_pinterest_image_campaign`, `create_pinterest_video_campaign`,
 `create_pinterest_carousel_campaign`, `create_pinterest_catalog_campaign`, and
 `create_pinterest_pin_campaign` to promote a Pin the account already has. A new ad's Pin is
-ad-only unless a board is given. A location left out defaults to the United States: say so before
+ad-only unless a board is given. A location left out defaults to the United States, on a create or a new ad group: say so before
 the yes. When a create or `add_pinterest_ad` makes a new Pin, ask the AI disclosure question it
 requires; never assume the answer. `resume_pinterest_campaign` turns it on.
 

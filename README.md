@@ -59,8 +59,8 @@ The plugin sends requests to Adneuron's hosted service. Confirmed operations can
 the connected ad platforms, including selected media uploads. Account results and previews enter
 your Claude conversation; the user's selected media may be retained/processed as described in
 Adneuron's [privacy policy](https://adneuron.ai/privacy). Only when the user asks, a customer list
-can be sent to LinkedIn or Pinterest and CRM stages to LinkedIn (emails hashed; a LinkedIn
-contact list's names, job titles and companies go as plain text unless the user picks emails
-only), and lead form answers from Meta, LinkedIn, TikTok or Pinterest can be read into the
+can be sent to LinkedIn or Pinterest and CRM stages to LinkedIn (emails and mobile IDs
+hashed; Pinterest partner IDs as given; a LinkedIn contact list's names, job titles, companies
+and countries go as plain text unless the user picks emails only), and lead form answers from Meta, LinkedIn, TikTok or Pinterest can be read into the
 conversation. Never transfer account data to unrelated services
 without the user's request. [Support](https://adneuron.ai/support).

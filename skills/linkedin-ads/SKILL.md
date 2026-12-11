@@ -34,9 +34,10 @@ These make a group, a paused campaign and its ad in one confirmed call:
 `create_linkedin_document_campaign`, `create_linkedin_event_campaign`,
 `create_linkedin_conversation_campaign`, `create_linkedin_thought_leader_campaign`, and for lead
 generation `create_linkedin_lead_gen_campaign`, `create_linkedin_lead_gen_video_campaign` and
-`create_linkedin_lead_gen_carousel_campaign`. `resume_linkedin_campaign` turns a campaign on.
-A location left out defaults to the United States and the language to English, on a create or a
-new campaign: say so before the yes. Show any notice the create tool's description requires, such as the EU political-ads one.
+`create_linkedin_lead_gen_carousel_campaign`. `resume_linkedin_campaign` turns a campaign on. A
+location left out defaults to the United States and the language to English, on a create or a
+new campaign: say so before the yes. Show any notice the create tool's description requires,
+such as the EU political-ads one.
 
 One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
 `add_linkedin_ad`; `duplicate_linkedin_campaign` makes a paused copy. Supporting creates:
@@ -53,14 +54,15 @@ One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
   and returns a code for it; after the user's yes, the second call sends only that code, within
   15 minutes. An item that changed since the card isn't sent: say so.
 - Offer pausing or archiving beside removal; both can be undone. Archive with
-  `update_linkedin_campaign` (status ARCHIVED). Removal is permanent: `remove_linkedin_campaign`, `remove_linkedin_campaign_group`,
-  `remove_linkedin_ad`.
+  `update_linkedin_campaign` (status ARCHIVED). Removal is permanent:
+  `remove_linkedin_campaign`, `remove_linkedin_campaign_group`, `remove_linkedin_ad`.
 
 ## Media and audiences
 
 Creates take an image or video link uploaded in the same call. `upload_linkedin_images`,
-`upload_linkedin_video` and `upload_linkedin_document` add media first. `upload_linkedin_audience_list`
-and `upload_linkedin_crm_stages` send the user's own lists only when they ask.
+`upload_linkedin_video` and `upload_linkedin_document` add media first.
+`upload_linkedin_audience_list` and `upload_linkedin_crm_stages` send the user's own lists only
+when they ask.
 
 ## Analysis
 
