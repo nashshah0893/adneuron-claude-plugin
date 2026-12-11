@@ -52,8 +52,8 @@ One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
   `create_linkedin_campaign_groups`, `remove_linkedin_campaigns`. The first call shows the card
   and returns a code for it; after the user's yes, the second call sends only that code, within
   15 minutes. An item that changed since the card isn't sent: say so.
-- Archiving a campaign can be undone and is often what the user wants; the tool's description
-  says how. Removal is permanent: `remove_linkedin_campaign`, `remove_linkedin_campaign_group`,
+- Offer pausing or archiving beside removal; both can be undone. Archive with
+  `update_linkedin_campaign` (status ARCHIVED). Removal is permanent: `remove_linkedin_campaign`, `remove_linkedin_campaign_group`,
   `remove_linkedin_ad`.
 
 ## Media and audiences
