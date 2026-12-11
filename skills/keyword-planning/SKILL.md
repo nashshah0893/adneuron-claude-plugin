@@ -1,6 +1,6 @@
 ---
 name: keyword-planning
-description: Researches Google Ads keyword ideas, historical cost estimates and campaign planning with AdNeuron. Use for search volume, keyword themes, budget options or planning a Google Search campaign; does not promise traffic or create a campaign automatically.
+description: Researches Google Ads keyword ideas, historical cost estimates and campaign planning with Adneuron. Use for search volume, keyword themes, budget options or planning a Google Search campaign; does not promise traffic or create a campaign automatically.
 ---
 
 # Keyword and campaign planning
@@ -23,7 +23,7 @@ Read `references/adneuron-rules.md` first.
 6. Present a concise keyword table, optional scenario comparison, suggested structure and one
    follow-up. If the user wants to create the campaign, continue with `campaign-creation`
    (show the full campaign, get an explicit yes, create it paused). Do not default to manual
-   Google Ads instructions when AdNeuron can handle it; if it cannot, explain that limitation.
+   Google Ads instructions when Adneuron can handle it; if it cannot, explain that limitation.
 
 No native account changes occur during research. Approval of keyword ideas is not approval to
 create, activate or change spend.

@@ -1,6 +1,6 @@
 ---
 name: budget-review
-description: Reviews Google Ads and Meta Ads budget ownership, spend pacing and a user's budget target with AdNeuron. Use for budget totals, spending pace, underspend or allocation questions. Does not execute changes.
+description: Reviews Google Ads and Meta Ads budget ownership, spend pacing and a user's budget target with Adneuron. Use for budget totals, spending pace, underspend or allocation questions. Does not execute changes.
 ---
 
 # Budget review

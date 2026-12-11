@@ -1,6 +1,6 @@
 ---
 name: campaign-media
-description: Helps the user choose, check and upload images and videos for Google Ads and Meta Ads with AdNeuron, and use them in ads. Shows exactly what will be uploaded and gets the user's explicit yes first. Uploading alone creates no ad.
+description: Helps the user choose, check and upload images and videos for Google Ads and Meta Ads with Adneuron, and use them in ads. Shows exactly what will be uploaded and gets the user's explicit yes first. Uploading alone creates no ad.
 ---
 
 # Campaign images and videos

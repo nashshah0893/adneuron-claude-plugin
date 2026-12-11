@@ -3,8 +3,9 @@
 ## 0.4.3
 
 - Plugin manifest: remove the repository and author links and change the author name from the
-  bare domain to "AdNeuron"; the directory flagged them as download or web-address text. The
+  bare domain to "Adneuron"; the directory flagged them as download or web-address text. The
   homepage and privacy policy links remain.
+- Write the product name as "Adneuron" in the README, skills and rules.
 
 ## 0.4.2
 

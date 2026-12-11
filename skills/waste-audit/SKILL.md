@@ -1,6 +1,6 @@
 ---
 name: waste-audit
-description: Reviews AdNeuron's stored open workspace waste findings and data-health evidence. Use for suspected wasted spend or connection health. The legacy findings list does not establish a requested period, affected account or verified monetary loss.
+description: Reviews Adneuron's stored open workspace waste findings and data-health evidence. Use for suspected wasted spend or connection health. The legacy findings list does not establish a requested period, affected account or verified monetary loss.
 ---
 
 # Waste and data-health review
