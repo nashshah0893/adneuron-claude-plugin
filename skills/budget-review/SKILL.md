@@ -5,7 +5,7 @@ description: Reviews Google Ads and Meta Ads budget ownership, spend pacing and 
 
 # Budget review
 
-Read `references/adneuron-rules.md` before calling tools.
+Read the Adneuron working rules in this skill's references folder before calling tools.
 
 ## Workflow
 

@@ -5,7 +5,7 @@ description: Helps the user choose, check and upload images and videos for Googl
 
 # Campaign images and videos
 
-Read `references/adneuron-rules.md`. Choosing, uploading, using media in an ad and turning an
+Read the Adneuron working rules in this skill's references folder. Choosing, uploading, using media in an ad and turning an
 ad on are separate steps. Say which one is about to happen before it happens.
 
 ## Choose media

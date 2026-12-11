@@ -5,7 +5,7 @@ description: Guides changes the user asks for on existing Google Ads and Meta Ad
 
 # Change an existing campaign
 
-Read `references/adneuron-rules.md`. This skill guides a change the user asked for; it never
+Read the Adneuron working rules in this skill's references folder. This skill guides a change the user asked for; it never
 supplies spend authority and makes no change on its own.
 
 ## Find the right object and tool

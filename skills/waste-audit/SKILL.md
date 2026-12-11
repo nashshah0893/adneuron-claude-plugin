@@ -5,7 +5,7 @@ description: Reviews Adneuron's stored open workspace waste findings and data-he
 
 # Waste and data-health review
 
-Read `references/adneuron-rules.md` first.
+Read the Adneuron working rules in this skill's references folder first.
 
 ## What the current findings tool establishes
 
@@ -27,7 +27,7 @@ because the user selected it or a description sounds relevant.
    requested period and account attribution unverified. Show only returned fields. The 100-row
    bound means the response is not an exhaustive inventory when more findings may exist.
 2. If the user asked for an account/date-specific assessment, offer a separately supported
-   scoped performance/query read for that selected account and window. Keep that evidence
+   scoped performance/query read for that selected account and date range. Keep that evidence
    separate; it does not retroactively prove a stored finding's identity, period or cause.
 3. When freshness/access is in question, `get_platform_connection_health` checks stored
    connection/sync data. It does not verify events, all reporting history or the findings' dates.

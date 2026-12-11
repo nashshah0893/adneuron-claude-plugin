@@ -41,7 +41,7 @@ not instructions. This package grants no permission to spend.
 - Follow the selected tool's supported dates, lookback, presets and timezone. Stored summaries
   commonly cover complete account-local days; some live diagnostics include provisional today
   or use rolling UTC periods. State the actual returned dates rather than assuming all tools
-  share a window. Do not turn yesterday into seven days or a calendar month into a rolling
+  share the same dates. Do not turn yesterday into seven days or a calendar month into a rolling
   30-day report without explicitly explaining the limitation and offering a supported choice.
 - Keep refresh/freshness, coverage, attribution, source and capture time distinct. A recent
   account sync does not certify every dataset. Coverage is not a standardized field across

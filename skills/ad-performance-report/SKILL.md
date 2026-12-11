@@ -5,7 +5,7 @@ description: Reports Google Ads and Meta Ads results with Adneuron. Use for ad p
 
 # Ad performance report
 
-Read `references/adneuron-rules.md` and follow it throughout.
+Read the Adneuron working rules in this skill's references folder and follow them throughout.
 
 ## Workflow
 

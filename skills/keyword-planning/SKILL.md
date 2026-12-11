@@ -5,7 +5,7 @@ description: Researches Google Ads keyword ideas, historical cost estimates and 
 
 # Keyword and campaign planning
 
-Read `references/adneuron-rules.md` first.
+Read the Adneuron working rules in this skill's references folder first.
 
 1. Resolve a connected Google Ads account with `list_accounts`; Keyword Planner uses that
    account's access. Gather the business/service, location and language from existing context.

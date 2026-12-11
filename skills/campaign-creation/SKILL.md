@@ -5,7 +5,7 @@ description: Helps the user plan and create a new Google Ads or Meta Ads campaig
 
 # Create a campaign with the user
 
-Read `references/adneuron-rules.md`. Follow the server's current tools and each reply's
+Read the Adneuron working rules in this skill's references folder. Follow the server's current tools and each reply's
 `next_step`; this skill never enables a campaign type the server doesn't offer.
 
 ## Choose what to build

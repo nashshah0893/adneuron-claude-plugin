@@ -5,7 +5,7 @@ description: Investigates changes in Google Ads or Meta Ads performance with Adn
 
 # Performance diagnosis
 
-Read `references/adneuron-rules.md` first. Separate observations, missing evidence and hypotheses.
+Read the Adneuron working rules in this skill's references folder first. Separate observations, missing evidence and hypotheses.
 
 ## Start with the change
 
