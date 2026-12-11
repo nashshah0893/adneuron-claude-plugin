@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.3
+
+- Plugin manifest: remove the repository and author links and change the author name from the
+  bare domain to "AdNeuron"; the directory flagged them as download or web-address text. The
+  homepage and privacy policy links remain.
+
 ## 0.4.2
 
 - Meet the directory's text policy for community plugins: remove the marketplace file, the

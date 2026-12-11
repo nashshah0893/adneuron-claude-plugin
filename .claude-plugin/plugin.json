@@ -1,10 +1,9 @@
 {
   "name": "adneuron",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Google Ads and Meta Ads in Claude: reporting, diagnosis, budget review, keyword planning, media, and campaign creation and management, with every change shown first and made only after your explicit yes.",
   "author": {
-    "name": "AdNeuron.ai",
-    "url": "https://adneuron.ai"
+    "name": "AdNeuron"
   },
   "homepage": "https://adneuron.ai",
   "license": "MIT",
@@ -17,6 +16,5 @@
     "budgets",
     "keywords"
   ],
-  "privacyPolicyUrl": "https://adneuron.ai/privacy",
-  "repository": "https://github.com/nashshah0893/adneuron-claude-plugin"
+  "privacyPolicyUrl": "https://adneuron.ai/privacy"
 }
