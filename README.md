@@ -1,27 +1,15 @@
 # AdNeuron for Claude
 
-Work with Google Ads and Meta Ads through AdNeuron's hosted MCP service. This plugin adds
+Work with Google Ads and Meta Ads through AdNeuron's hosted service. This plugin adds
 workflows for reporting, diagnosis, budget review, keyword planning, campaign creation,
 media and explicitly confirmed campaign management. Actual operations depend on the connected
 account, permissions and live AdNeuron availability; a listed tool does not enable every format.
 
-## Install in Claude Code
+## Get started
 
-Add the marketplace, then install the plugin:
-
-```text
-/plugin marketplace add nashshah0893/adneuron-claude-plugin
-/plugin install adneuron@adneuron
-```
-
-See [Claude's installation guide](https://code.claude.com/docs/en/discover-plugins) for current
-installation and update options. Claude chat/Cowork plugin or connector availability depends on
-your account and organization; this repository is not proof of a public directory listing.
-
-The hosted endpoint is `https://mcp.adneuron.ai/mcp`. Claude discovers the current tool catalog
-from AdNeuron; this package does not embed backend implementations or a frozen tool schema.
-The first connection uses AdNeuron's sign-in/authorization flow. Link the relevant ad account
-in AdNeuron or use its connection tool. Never paste ad-platform passwords or API secrets into chat.
+In Claude, open Customize, then Plugins, find AdNeuron and add it. The first time Claude uses
+AdNeuron you sign in to AdNeuron and approve access; your ad accounts connect through Google's
+or Meta's own sign-in page, so never type sign-in details into the chat.
 
 ## Requirements
 
@@ -40,7 +28,7 @@ in AdNeuron or use its connection tool. Never paste ad-platform passwords or API
 | `keyword-planning` | Google keyword ideas, historical cost estimates and supported campaign planning | Plan Search keywords for my plumbing business. |
 | `campaign-creation` | Draft → show every setting → explicit yes → created paused | Help me create a Meta carousel campaign. |
 | `campaign-media` | Choose, check and upload images/videos with an explicit yes; use them in ads | Upload this image to my Meta account. |
-| `campaign-management` | Pause/resume, budgets, settings, targeting, keywords, ads and removal, each after an explicit yes | Lower this campaign's daily budget to $40. |
+| `campaign-management` | Pause/resume, budgets, settings, targeting, keywords, ads and removal, each after an explicit yes | Lower this campaign's daily budget to 40 a day. |
 
 Skills follow the live schema, actual results and returned next steps. Pending or unverified
 capabilities are not promised. Missing data stays unknown; fractional results, currencies,
@@ -65,15 +53,3 @@ Google/Meta, including selected media uploads. Account results and previews ente
 conversation; the user's selected media may be retained/processed as described in AdNeuron's
 [privacy policy](https://adneuron.ai/privacy). Never transfer account data to unrelated services
 without the user's request. [Support](https://adneuron.ai/support).
-
-## Maintainers
-
-The shared source of workflow rules is `references/adneuron-rules.md`. Each skill carries a
-copy under its own `references/` directory. After editing the shared source, copy it into every
-`skills/*/references/` folder, then run `claude plugin validate .`.
-
-This package contains only Markdown, JSON and the icon: the Claude plugin directory accepts
-scripts and other file types only from verified organizations, so keep tooling out of this
-repository. Name only tools the hosted server currently lists, and prefer describing the
-behaviour each tool's own description defines over copying it. Update both manifest versions
-for every package change.
