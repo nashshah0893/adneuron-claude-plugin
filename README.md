@@ -6,6 +6,11 @@ workflows for reporting, diagnosis, budget review, keyword planning, campaign cr
 media and explicitly confirmed campaign management. Actual operations depend on the connected
 account, permissions and live Adneuron availability; a listed tool does not enable every format.
 
+What the server's tools can do: send (customer lists, CRM stages, test leads, feedback),
+publish (create, upload, boost and turn on ads), delete (remove campaigns, ad groups, ads and
+more), pay (no tool makes payments) and change access (link Google Merchant Center, connect an
+ad account). Claude asks for your yes before each change; details are below.
+
 ## Requirements
 
 - An Adneuron account and a connected Google, Meta, LinkedIn, Amazon, TikTok or Pinterest ad
@@ -68,16 +73,16 @@ see that yes itself.
   a LinkedIn member to approve sponsoring their post, and your feedback to the Adneuron team.
 - **Delete:** remove campaigns, campaign groups, ad groups, ad sets, ads, asset groups,
   promotions, conversion actions and custom conversion goals; delete a Google shared negative
-  keyword list; archive LinkedIn lead forms and LinkedIn campaigns; and remove
-  keywords, negative keywords and targeting.
+  keyword list; archive LinkedIn lead forms; archive LinkedIn campaigns (a campaign can be
+  turned back on); and remove keywords, negative keywords and targeting.
   - Removing a campaign, ad group or ad can't be undone on any platform. Google, TikTok and
     LinkedIn remove it, and its past results stay in reports. Amazon and
     Pinterest archive it permanently (a Pinterest draft is deleted). Meta archives it by
     default, keeping its results in reports, or deletes it permanently when you ask.
   - Removing a Google asset group, and deleting a Google custom conversion goal, a shared
     negative keyword list or a Pinterest promotion, is permanent. A removed Google conversion
-    action is archived and can be turned back on, if Google allows it. A conversion action or
-    goal held in a Google manager account affects every account that uses it.
+    action is archived and can be turned back on, if Google allows it. Removing a conversion
+    action or goal held in a Google manager account affects every account that uses it.
 - **Pay:** no tool makes a payment or charges you. Turning a campaign on, raising a budget or
   changing bids lets the ad platform spend more from your own ad account, billed by that
   platform. An Amazon budget rule raises a budget later, on its schedule or event, without
