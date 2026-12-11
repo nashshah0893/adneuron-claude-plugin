@@ -1,6 +1,6 @@
 ---
 name: waste-audit
-description: Finds ad money that isn't working across Google, Meta (Facebook and Instagram), LinkedIn, Amazon, TikTok and Pinterest with Adneuron, from the stored waste findings and each platform's own waste checks, plus connection health. Use for suspected wasted spend, an account audit or connection health. Suggests fixes; makes no change without the user's yes.
+description: Finds ad money that isn't working with Adneuron: the waste checks for Meta (Facebook and Instagram), LinkedIn and Pinterest, the stored waste findings, and pointers for Google, Amazon and TikTok, plus connection health. Use for suspected wasted spend, an account audit or connection health. Suggests fixes; makes no change without the user's yes.
 ---
 
 # Waste and data-health review
@@ -14,10 +14,13 @@ Read the Adneuron working rules in this skill's references folder first.
 | Waste on Facebook or Instagram | `find_meta_waste`; product-level questions: `find_meta_catalog_waste` |
 | Waste on LinkedIn | `find_linkedin_waste` |
 | Waste on Pinterest | `find_pinterest_waste` |
-| The workspace's stored findings, all platforms | `scan_for_waste` |
+| The workspace's stored findings | `scan_for_waste` |
+| Google: searches that spend without results | `analyze_google_search_terms`, `analyze_google_pmax_search_terms` |
+| Amazon: search terms and targets that cost without sales | `get_amazon_search_terms`, `get_amazon_target_performance` |
+| TikTok: tired ads and budget split | `detect_tiktok_creative_fatigue`, `optimize_tiktok_budget` |
 | Is the data fresh and the connection working? | `get_platform_connection_health` |
 
-The platform checks read the account's own results. With no account given they return one
+The Meta, LinkedIn and Pinterest checks read the account's own results. With no account given they return one
 line per account of that platform: let the user pick one. Show their display as it is, then
 the fix choices, and follow `next_step`. Pass the user's target cost per result or ROAS only when
 they gave one; never assume a target.

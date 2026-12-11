@@ -30,8 +30,10 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
    the account. Never
    invent an ID or hash.
 3. For new images or videos, use the `campaign-media` skill first.
-4. Say any default the user hasn't seen. On Google, TikTok and Pinterest a location left out
-   defaults to the United States: say so before asking for the yes.
+4. Say any default the user hasn't seen. On Google, Meta, LinkedIn, TikTok and Pinterest a
+   location left out defaults to the United States: say so before asking for the yes. Ask any
+   question or notice the create tool's description requires (for example Pinterest's AI
+   disclosure or LinkedIn's EU political-ads notice) before the yes too.
 
 ## Confirm and create
 

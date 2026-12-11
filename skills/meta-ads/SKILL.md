@@ -35,7 +35,8 @@ Never add a campaign budget to the budgets of its own ad sets.
 Start with `select_meta_campaign_type`. Each create is one confirmed call that makes the campaign
 paused with its ad set and ad on: `create_meta_image_campaign`, `create_meta_video_campaign`,
 `create_meta_carousel_campaign`, `create_meta_catalog_campaign`, and `create_meta_post_campaign`
-to boost a post from `list_meta_posts`. `resume_meta_campaign` turns it on. If a create lists
+to boost a post from `list_meta_posts`. `resume_meta_campaign` turns it on. A location left out defaults to the
+United States: say so before the yes. If a create lists
 missing or invalid fields, it created nothing: ask the user, then call again with everything.
 
 Add one level at a time with `add_meta_ad_set` and `add_meta_ad`; `duplicate_meta_campaign` makes

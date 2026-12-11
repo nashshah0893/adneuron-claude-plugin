@@ -19,7 +19,7 @@ Read the Adneuron working rules in this skill's references folder before calling
    budgets of its own ad sets. State each budget's period; a shared budget isn't always daily.
    Other platforms keep budgets at their own level: a LinkedIn campaign (not its group), a
    TikTok ad group (or the campaign with campaign budget optimization and on Smart+), a
-   Pinterest ad group (the campaign holds a spend cap), an Amazon campaign
+   Pinterest ad group (or the campaign with campaign budget optimization), an Amazon campaign
    (`get_amazon_budget_usage` shows how much of today's budget each has used). Read them with
    the platform's live lists; its skill names them.
 3. Get compatible actual spend using `get_performance_summary` or a targeted performance tool.

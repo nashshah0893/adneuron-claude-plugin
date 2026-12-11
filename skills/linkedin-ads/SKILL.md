@@ -35,6 +35,8 @@ These make a group, a paused campaign and its ad in one confirmed call:
 `create_linkedin_conversation_campaign`, `create_linkedin_thought_leader_campaign`, and for lead
 generation `create_linkedin_lead_gen_campaign`, `create_linkedin_lead_gen_video_campaign` and
 `create_linkedin_lead_gen_carousel_campaign`. `resume_linkedin_campaign` turns a campaign on.
+A location left out defaults to the United States and the language to English: say so before the
+yes. Show any notice the create tool's description requires, such as the EU political-ads one.
 
 One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
 `add_linkedin_ad`; `duplicate_linkedin_campaign` makes a paused copy. Supporting creates:
@@ -48,8 +50,10 @@ One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
   change card: show its lines (old to new).
 - Up to 20 under one card and one yes: `update_linkedin_campaigns`, `update_linkedin_ads`,
   `create_linkedin_campaign_groups`, `remove_linkedin_campaigns`. The first call shows the card
-  and returns a code for it; after the user's yes, the second call sends only that code.
-- Removal is permanent: `remove_linkedin_campaign`, `remove_linkedin_campaign_group`,
+  and returns a code for it; after the user's yes, the second call sends only that code, within
+  15 minutes. An item that changed since the card isn't sent: say so.
+- Archiving a campaign can be undone and is often what the user wants; the tool's description
+  says how. Removal is permanent: `remove_linkedin_campaign`, `remove_linkedin_campaign_group`,
   `remove_linkedin_ad`.
 
 ## Media and audiences

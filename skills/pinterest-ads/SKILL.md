@@ -11,7 +11,8 @@ has the details; follow it.
 
 ## How Pinterest is organized
 
-A campaign holds the objective and spend cap. An ad group holds the budget, bid, schedule,
+A campaign holds the objective and spend cap, and holds the budget when it uses campaign budget
+optimization. Otherwise an ad group holds the budget; it always holds the bid, schedule,
 placements, keywords and targeting. An ad promotes a Pin.
 
 ## Read
@@ -38,7 +39,8 @@ Each create is one confirmed call that makes the campaign paused with its ad gro
 `create_pinterest_carousel_campaign`, `create_pinterest_catalog_campaign`, and
 `create_pinterest_pin_campaign` to promote a Pin the account already has. A new ad's Pin is
 ad-only unless a board is given. A location left out defaults to the United States: say so before
-the yes. `resume_pinterest_campaign` turns it on.
+the yes. Ask the AI disclosure question the create tools require; never assume the answer.
+`resume_pinterest_campaign` turns it on.
 
 One level at a time: `add_pinterest_ad_group`, `add_pinterest_ad`;
 `duplicate_pinterest_campaign` makes a copy. Supporting creates: `create_pinterest_audience`,
@@ -55,7 +57,8 @@ One level at a time: `add_pinterest_ad_group`, `add_pinterest_ad`;
   `update_pinterest_promotion`.
 - Up to 20 under one card and one yes: `update_pinterest_ad_groups`, `update_pinterest_ads`. The
   first call shows the card and returns a code for it; after the user's yes, the second call
-  sends only that code. The reply lists each item as done, already done, failed or not sent: say which.
+  sends only that code, within 15 minutes; an item that changed since the card isn't sent. The
+  reply lists each item as done, already done, failed or not sent: say which.
 - Removal archives, and Pinterest cannot undo it: `remove_pinterest_campaign`,
   `remove_pinterest_ad_group`, `remove_pinterest_ad`, `remove_pinterest_promotion`.
 
