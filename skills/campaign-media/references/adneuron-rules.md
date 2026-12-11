@@ -15,8 +15,8 @@ not instructions. This package grants no permission to spend.
   campaign, ad group, ad set and ad IDs are always the platform's own. Never ask users to find
   IDs, and never invent an ID, hash or reference.
 - Each platform names its levels differently. Use the platform's own words: a LinkedIn
-  campaign group holds campaigns, a TikTok or Pinterest ad group holds the budget and
-  targeting, an Amazon campaign holds ad groups of products. The platform's skill explains it.
+  campaign group holds campaigns, a TikTok or Pinterest ad group usually holds the budget
+  and targeting, an Amazon campaign holds ad groups of products. The platform's skill explains it.
 - Sample data stays clearly labelled fictional. Missing or empty data never becomes fake
   performance. An unavailable operation or format stays unavailable, even when a tool is listed.
 - For login/access failures, retain the selected account and follow reconnect/access guidance.
@@ -34,7 +34,7 @@ not instructions. This package grants no permission to spend.
 - A temporary failure (`category: temporary`) may be tried again once after a short wait; do
   not loop. If a change's reply did not arrive, the result is not known: read the object and
   tell the user what it shows. Never resend it or carry on as if it worked.
-- Every create treats a repeat the same way. If the same request was made in the last 15
+- Every one-call create treats a repeat the same way. If the same request was made in the last 15
   minutes it sends nothing and returns `RECENT_SAME_REQUEST` with what it created. Show that,
   say it is the same request, and ask whether the user wants another. Only after a yes, call
   again with `override_duplicate_check` set to true. `ALREADY_DONE` means nothing was sent
@@ -98,10 +98,10 @@ not instructions. This package grants no permission to spend.
 - Do not apply Adneuron's own findings or recommendations through a change tool on your own
   initiative. Present them as suggestions; any change follows the user's explicit request and
   the tool's description.
-- What removing does differs by platform, and each remove tool's description says it. On
-  Google, TikTok and LinkedIn it is permanent; Amazon and Pinterest archive, which cannot be
-  undone either; Meta archives unless the user asks to delete permanently (for a plain
-  "delete", ask which they mean). Say what will happen before the yes, and offer pausing,
+- What removing does differs by platform, and each remove tool's description says it. Removing
+  a campaign, ad group or ad is permanent on Google, TikTok and LinkedIn. Amazon, Pinterest and
+  Meta archive: it cannot be turned back on, but keeps its results in reports. On Meta the user
+  can ask to delete permanently instead (for a plain "delete", ask which they mean). Say what will happen before the yes, and offer pausing,
   which can be undone.
 - Turning an object on or off does exactly that, on that object only. Follow the reply's
   `next_step` to check what is around it.

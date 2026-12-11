@@ -1,6 +1,6 @@
 ---
 name: pinterest-ads
-description: Works with Pinterest Ads through Adneuron — image, video, carousel, catalog and existing-Pin campaigns, ad groups, keywords, targeting, audiences, conversion tags, lead forms and promotions. Use whenever the user mentions Pinterest ads or promoted Pins; it maps their request to Adneuron's Pinterest tools and Pinterest's own rules.
+description: Works with Pinterest Ads through the user's Adneuron-connected accounts — image, video, carousel, catalog and existing-Pin campaigns, ad groups, keywords, targeting, audiences, conversion tags, lead forms and promotions. Use when the user works with Pinterest ads or promoted Pins through Adneuron; it maps their request to Adneuron's Pinterest tools and Pinterest's own rules.
 ---
 
 # Pinterest Ads
@@ -39,9 +39,8 @@ Each create is one confirmed call that makes the campaign paused with its ad gro
 `create_pinterest_carousel_campaign`, `create_pinterest_catalog_campaign`, and
 `create_pinterest_pin_campaign` to promote a Pin the account already has. A new ad's Pin is
 ad-only unless a board is given. A location left out defaults to the United States: say so before
-the yes. When a create makes a new Pin, ask the AI disclosure question it requires; never assume the
-answer.
-`resume_pinterest_campaign` turns it on.
+the yes. When a create or `add_pinterest_ad` makes a new Pin, ask the AI disclosure question it
+requires; never assume the answer. `resume_pinterest_campaign` turns it on.
 
 One level at a time: `add_pinterest_ad_group`, `add_pinterest_ad`;
 `duplicate_pinterest_campaign` makes a copy. Supporting creates: `create_pinterest_audience`,
@@ -61,7 +60,8 @@ One level at a time: `add_pinterest_ad_group`, `add_pinterest_ad`;
   sends only that code, within 15 minutes; an item that changed since the card isn't sent. The
   reply lists each item as done, already done, failed or not sent: say which.
 - Removal archives, and Pinterest cannot undo it: `remove_pinterest_campaign`,
-  `remove_pinterest_ad_group`, `remove_pinterest_ad`, `remove_pinterest_promotion`.
+  `remove_pinterest_ad_group`, `remove_pinterest_ad`. `remove_pinterest_promotion` deletes a
+  promotion permanently.
 
 ## Media and lists
 

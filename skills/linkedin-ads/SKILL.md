@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads
-description: Works with LinkedIn Ads through Adneuron — campaign groups, campaigns and ads, image, video, carousel, text, document, event, conversation and lead generation formats, audiences, conversions and lead forms. Use whenever the user mentions LinkedIn ads or B2B advertising on LinkedIn; it maps their request to Adneuron's LinkedIn tools and LinkedIn's own rules.
+description: Works with LinkedIn Ads through the user's Adneuron-connected accounts — campaign groups, campaigns and ads, image, video, carousel, text, document, event, conversation and lead generation formats, audiences, conversions and lead forms. Use when the user works with LinkedIn ads through Adneuron; it maps their request to Adneuron's LinkedIn tools and LinkedIn's own rules.
 ---
 
 # LinkedIn Ads
@@ -35,8 +35,8 @@ These make a group, a paused campaign and its ad in one confirmed call:
 `create_linkedin_conversation_campaign`, `create_linkedin_thought_leader_campaign`, and for lead
 generation `create_linkedin_lead_gen_campaign`, `create_linkedin_lead_gen_video_campaign` and
 `create_linkedin_lead_gen_carousel_campaign`. `resume_linkedin_campaign` turns a campaign on.
-A location left out defaults to the United States and the language to English: say so before the
-yes. Show any notice the create tool's description requires, such as the EU political-ads one.
+A location left out defaults to the United States and the language to English, on a create or a
+new campaign: say so before the yes. Show any notice the create tool's description requires, such as the EU political-ads one.
 
 One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,
 `add_linkedin_ad`; `duplicate_linkedin_campaign` makes a paused copy. Supporting creates:

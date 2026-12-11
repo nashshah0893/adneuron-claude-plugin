@@ -1,6 +1,6 @@
 ---
 name: meta-ads
-description: Works with Meta Ads (Facebook and Instagram) through Adneuron — image, video, carousel, boosted post and catalog campaigns, ad sets, ads, audiences, pixels, lead forms and creative analysis. Use whenever the user mentions Meta, Facebook or Instagram ads; it maps their request to Adneuron's Meta tools and Meta's own rules.
+description: Works with Meta Ads (Facebook and Instagram) through the user's Adneuron-connected accounts — image, video, carousel, boosted post and catalog campaigns, ad sets, ads, audiences, pixels, lead forms and creative analysis. Use when the user works with Meta, Facebook or Instagram ads through Adneuron; it maps their request to Adneuron's Meta tools and Meta's own rules.
 ---
 
 # Meta Ads (Facebook and Instagram)
@@ -21,6 +21,8 @@ Never add a campaign budget to the budgets of its own ad sets.
   `include_creative` for the creative).
 - One campaign in full: `get_meta_campaign_details`; an ad set's audience:
   `get_meta_ad_set_targeting`; learning: `get_meta_ad_set_learning_status` for one selected ad set.
+- Targeting: `search_meta_targeting` and `browse_meta_targeting` find the IDs targeting
+  needs.
 - Pages and identities: `list_meta_pages`, `list_meta_instagram_accounts`,
   `get_meta_advertiser_identities`. Tracking: `list_meta_pixels`, `get_meta_pixel_stats`.
 - Audiences and leads: `list_meta_custom_audiences`, `get_meta_audience_insights`,
@@ -36,7 +38,8 @@ Start with `select_meta_campaign_type`. Each create is one confirmed call that m
 paused with its ad set and ad on: `create_meta_image_campaign`, `create_meta_video_campaign`,
 `create_meta_carousel_campaign`, `create_meta_catalog_campaign`, and `create_meta_post_campaign`
 to boost a post from `list_meta_posts`. `resume_meta_campaign` turns it on. A location left out
-defaults to the United States: say so before the yes. If a create lists missing or invalid
+defaults to the United States, on a create or a new ad set: say so before the yes. Ads shown in
+the EU need a beneficiary Meta asks for: ask the user. If a create lists missing or invalid
 fields, it created nothing: ask the user, then call again with everything.
 
 Add one level at a time with `add_meta_ad_set` and `add_meta_ad`; `duplicate_meta_campaign` makes
@@ -51,7 +54,8 @@ elections or politics (Meta's special ad categories), ask the user; never guess.
 - Settings: `update_meta_campaign`, `update_meta_ad_set`, `update_meta_ad`,
   `update_meta_ad_set_targeting`, `update_meta_product_set`.
 - Removal archives by default: `remove_meta_campaign`, `remove_meta_ad_set`, `remove_meta_ad`.
-  Delete permanently only when the user says so; for a plain "delete", ask which they mean.
+  An archived object can't be turned back on, but keeps its results in reports. Delete
+  permanently only when the user says so; for a plain "delete", ask which they mean.
 
 ## Media
 

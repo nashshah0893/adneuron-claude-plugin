@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads
-description: Works with TikTok Ads through Adneuron — video and Smart+ campaigns, Spark ads from existing posts, ad groups, targeting, pixels, lead forms and video performance. Use whenever the user mentions TikTok ads; it maps their request to Adneuron's TikTok tools and TikTok's own rules.
+description: Works with TikTok Ads through the user's Adneuron-connected accounts — video and Smart+ campaigns, Spark ads from existing posts, ad groups, targeting, pixels, lead forms and video performance. Use when the user works with TikTok ads through Adneuron; it maps their request to Adneuron's TikTok tools and TikTok's own rules.
 ---
 
 # TikTok Ads

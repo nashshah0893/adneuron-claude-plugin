@@ -1,6 +1,6 @@
 ---
 name: google-ads
-description: Works with Google Ads through Adneuron — Search, Display, Demand Gen, Performance Max and Shopping campaigns, keywords, negative keywords, assets, conversions and shared budgets. Use whenever the user mentions Google Ads, AdWords, Performance Max or Google Shopping; it maps their request to Adneuron's Google tools and Google's own rules.
+description: Works with Google Ads through the user's Adneuron-connected accounts — Search, Display, Demand Gen, Performance Max and Shopping campaigns, keywords, negative keywords, assets, conversions and shared budgets. Use when the user works with Google Ads, Performance Max or Google Shopping through Adneuron; it maps their request to Adneuron's Google tools and Google's own rules.
 ---
 
 # Google Ads
@@ -23,6 +23,7 @@ instead of ad groups; Shopping uses product groups with a bid for each group of 
   `list_google_shared_bid_strategies`, `list_google_conversion_actions`.
 - One campaign in full: `get_google_campaign_details`; its targeting:
   `get_google_campaign_targeting` and `get_google_ad_group_targeting`.
+- Targeting: `search_google_targeting` finds the IDs targeting needs.
 - Keywords and search: `get_google_keywords`, `get_google_keyword_performance`,
   `analyze_google_search_terms`, `analyze_google_pmax_search_terms`,
   `get_google_negative_keyword_lists`, `get_google_pmax_search_themes`.
@@ -39,7 +40,8 @@ create tool. Each create is one confirmed call that makes the campaign paused wi
 (or asset groups) and ads on: `create_google_search_campaign`, `create_google_display_campaign`,
 `create_google_demand_gen_campaign`, `create_google_pmax_campaign` (standard, or retail from a
 Merchant Center feed) and `create_google_shopping_campaign`. `resume_google_campaign` turns it on.
-A location left out defaults to the United States: say so before the yes.
+A location left out defaults to the United States, on a create or a new ad group: say so before
+the yes.
 
 Add one level at a time with `add_google_ad_group`, `add_google_ad`,
 `add_google_pmax_asset_group` and `add_google_shopping_ad_group`.
@@ -61,10 +63,10 @@ Add one level at a time with `add_google_ad_group`, `add_google_ad`,
   `update_google_pmax_audience_signals`, `update_google_pmax_search_themes`,
   `update_google_pmax_brand`. Shopping: `update_google_shopping_product_groups`.
 - Conversions: `create_google_conversion_action`, `update_google_conversion_action`,
-  `update_google_campaign_conversion_goals`.
+  `update_google_campaign_conversion_goals`. `remove_google_conversion_action` archives one;
+  `update_google_conversion_action` (status ENABLED) turns it back on.
 - Removal is permanent: `remove_google_campaign`, `remove_google_ad_group`, `remove_google_ad`,
-  `remove_google_pmax_asset_group`, `remove_google_conversion_action`,
-  `remove_google_custom_conversion_goal`.
+  `remove_google_pmax_asset_group`, `remove_google_custom_conversion_goal`.
 
 ## Media
 

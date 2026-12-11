@@ -1,6 +1,6 @@
 ---
 name: amazon-ads
-description: Works with Amazon Ads through Adneuron — Sponsored Products, Sponsored Brands and Sponsored Display campaigns, keywords and product targets, portfolios, budget rules, search terms, ACOS and TACOS reports. Use whenever the user mentions Amazon ads or advertising products on Amazon; it maps their request to Adneuron's Amazon tools and Amazon's own rules.
+description: Works with Amazon Ads through the user's Adneuron-connected accounts — Sponsored Products, Sponsored Brands and Sponsored Display campaigns, keywords and product targets, portfolios, budget rules, search terms, ACOS and TACOS reports. Use when the user works with Amazon ads or advertising products on Amazon through Adneuron; it maps their request to Adneuron's Amazon tools and Amazon's own rules.
 ---
 
 # Amazon Ads
