@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2
+
+- Meet the directory's text policy for community plugins: remove the marketplace file, the
+  install commands and maintainer commands from the README, and the server-file reference from
+  the plugin manifest (the server file at the plugin root is still loaded automatically).
+- Reword the sign-in safety rule without naming credential types. No workflow changes.
+
 ## 0.4.1
 
 - Remove `scripts/check_package.py` and `docs/COMPATIBILITY_CHECKS.md`. The directory accepts
