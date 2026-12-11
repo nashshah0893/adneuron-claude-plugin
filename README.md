@@ -68,16 +68,16 @@ see that yes itself.
   a LinkedIn member to approve sponsoring their post, and your feedback to the Adneuron team.
 - **Delete:** remove campaigns, campaign groups, ad groups, ad sets, ads, asset groups,
   promotions, conversion actions and custom conversion goals; delete a Google shared negative
-  keyword list; archive LinkedIn lead forms and LinkedIn campaigns; and remove
-  keywords, negative keywords and targeting.
+  keyword list; archive LinkedIn lead forms and LinkedIn campaigns (both can be turned back
+  on); and remove keywords, negative keywords and targeting.
   - Removing a campaign, ad group or ad can't be undone on any platform. Google, TikTok and
     LinkedIn remove it, and its past results stay in reports. Amazon and
     Pinterest archive it permanently (a Pinterest draft is deleted). Meta archives it by
     default, keeping its results in reports, or deletes it permanently when you ask.
   - Removing a Google asset group, and deleting a Google custom conversion goal, a shared
     negative keyword list or a Pinterest promotion, is permanent. A removed Google conversion
-    action is archived and can be turned back on, if Google allows it. A conversion action or
-    goal held in a Google manager account affects every account that uses it.
+    action is archived and can be turned back on, if Google allows it. Removing a conversion
+    action or goal held in a Google manager account affects every account that uses it.
 - **Pay:** no tool makes a payment or charges you. Turning a campaign on, raising a budget or
   changing bids lets the ad platform spend more from your own ad account, billed by that
   platform. An Amazon budget rule raises a budget later, on its schedule or event, without
