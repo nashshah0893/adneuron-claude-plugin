@@ -12,10 +12,15 @@
     "advertising",
     "google-ads",
     "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "campaigns",
+    "paid-media",
     "marketing",
     "ppc",
     "budgets",
-    "keywords"
+    "keywords",
+    "reporting"
   ],
   "privacyPolicyUrl": "https://adneuron.ai/privacy"
 }
