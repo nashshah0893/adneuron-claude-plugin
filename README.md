@@ -56,7 +56,11 @@ Adneuron calls can count toward your plan. Reuse results while following necessa
 and recovery; do not bypass a limit or retry an ambiguous write.
 
 The plugin sends requests to Adneuron's hosted service. Confirmed operations can involve
-the connected ad platforms, including selected media uploads. Account results and previews enter your Claude
-conversation; the user's selected media may be retained/processed as described in Adneuron's
-[privacy policy](https://adneuron.ai/privacy). Never transfer account data to unrelated services
+the connected ad platforms, including selected media uploads. Account results and previews enter
+your Claude conversation; the user's selected media may be retained/processed as described in
+Adneuron's [privacy policy](https://adneuron.ai/privacy). Only when the user asks, a customer list
+can be sent to LinkedIn or Pinterest and CRM stages to LinkedIn (emails hashed; a LinkedIn
+contact list's names, job titles and companies go as plain text unless the user picks emails
+only), and lead form answers from Meta, LinkedIn, TikTok or Pinterest can be read into the
+conversation. Never transfer account data to unrelated services
 without the user's request. [Support](https://adneuron.ai/support).
