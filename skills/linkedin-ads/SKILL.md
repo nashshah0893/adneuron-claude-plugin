@@ -6,8 +6,8 @@ description: Works with LinkedIn Ads through the user's Adneuron-connected accou
 # LinkedIn Ads
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
-skills for reports, budgets, diagnosis, creation, media and changes. Each tool's own description
-has the details; follow it. Use LinkedIn's own words when you talk about it.
+skills for reports, budgets, diagnosis, creation, media and changes. Check each tool's inputs with
+`describe_tool`. Use LinkedIn's own words when you talk about it.
 
 ## How LinkedIn is organized
 
@@ -36,7 +36,7 @@ These make a group, a paused campaign and its ad in one confirmed call:
 generation `create_linkedin_lead_gen_campaign`, `create_linkedin_lead_gen_video_campaign` and
 `create_linkedin_lead_gen_carousel_campaign`. `resume_linkedin_campaign` turns a campaign on. A
 location left out defaults to the United States and the language to English, on a create or a
-new campaign: say so before the yes. Show any notice the create tool's description requires,
+new campaign: say so before the yes. Show any notice the create tool's inputs ask for,
 such as the EU political-ads one.
 
 One level at a time: `create_linkedin_campaign_group`, `add_linkedin_campaign`,

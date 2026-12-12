@@ -17,9 +17,8 @@ supplies spend authority and makes no change on its own.
    name; ask only if the user's choice is ambiguous.
 2. Pick the tool that matches the change. Adneuron's tools are named by what they do — for
    example the pause and resume tools for on/off, the update tools for budgets, settings,
-   targeting, keywords and ads, and the remove tools for removal. Find the tool with `find_tools` or the platform skill and
-   read its description with `describe_tool`; it says what to show the user and which current
-   values to pass.
+   targeting, keywords and ads, and the remove tools for removal. Find the tool with `find_tools` or the platform skill;
+   `describe_tool` gives its inputs. Show the user the change as the rules say.
 3. If no tool covers the change, say so plainly and explain where to make it in the platform's
    own ads manager. Don't substitute a different change.
 
@@ -33,14 +32,14 @@ supplies spend authority and makes no change on its own.
    - Done: show the new value the reply read back.
    - Changed since you showed it: nothing was sent; show the current value and ask again.
    - Already in place: say so; nothing else was changed.
-   - Uncertain or failed: say what's known, follow the reply's `next_step`, and don't repeat
+   - Uncertain or failed: say what's known, read the object back with the platform's list or details tool before anything else; don't resend, and don't repeat
      the change blindly.
-4. A change affects only the object named. Follow the reply's `next_step` to check related
+4. A change affects only the object named. Then check related
    objects (for example, a resumed campaign whose ad sets are still paused).
 
 ## Do not
 
-- Don't change several objects in one step unless the tool says it does. The LinkedIn and
+- Don't change several objects in one step unless the tool's inputs take several objects. The LinkedIn and
   Pinterest tools that change up to 20 at once show one card first and take one yes for it.
 - Don't apply an Adneuron finding or your own suggestion without the user asking for that
   exact change.

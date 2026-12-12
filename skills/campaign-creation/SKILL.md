@@ -5,8 +5,7 @@ description: Helps the user plan and create a new ad campaign on Google, Meta (F
 
 # Create a campaign with the user
 
-Read the Adneuron working rules in this skill's references folder. Follow the server's current tools and each reply's
-`next_step`; this skill never enables a campaign type the server doesn't offer.
+Read the Adneuron working rules in this skill's references folder. Use the server's current tools; this skill never enables a campaign type the server doesn't offer.
 
 ## Choose what to build
 
@@ -15,8 +14,8 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
    the ad; don't default everyone to purchases.
 2. On Google or Meta, call `select_google_campaign_type` or `select_meta_campaign_type`: they
    list the campaign types Adneuron can create now, what each needs and which tools to call. On
-   LinkedIn, Amazon, TikTok or Pinterest, the platform's skill lists its create tools; read the
-   chosen tool's description for what it needs. Recommend one that fits and say why. If the
+   LinkedIn, Amazon, TikTok or Pinterest, the platform's skill lists its create tools; check the
+   chosen tool's inputs for what it needs. Recommend one that fits and say why. If the
    type the user wants isn't offered, say so; don't switch silently.
 
 ## Draft
@@ -33,7 +32,7 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
 4. Say any default the user hasn't seen. On Google, Meta, LinkedIn, TikTok and Pinterest a
    location left out defaults to the United States, also when adding an ad group, ad set or
    LinkedIn campaign: say so before asking for the yes. Ask any
-   question or notice the create tool's description requires (for example Pinterest's AI
+   question or notice the create tool's inputs ask for (for example Pinterest's AI
    disclosure or LinkedIn's EU political-ads notice) before the yes too.
 
 ## Confirm and create
@@ -52,7 +51,7 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
 
 - Report what the reply says was created, with its IDs and status. Created paused is not
   approved by the platform or serving.
-- If the result is partial or uncertain, say what's known and follow the reply's `next_step`;
+- If the result is partial or uncertain, say what's known and read the object back with the platform's list or details tool before anything else; don't resend;
   don't create it again to "retry".
 - Turning the campaign on is a separate change: offer it, and if the user wants it, follow the
   `campaign-management` skill (show it, get a yes, then resume).

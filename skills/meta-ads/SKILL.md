@@ -6,8 +6,8 @@ description: Works with Meta Ads (Facebook and Instagram) through the user's Adn
 # Meta Ads (Facebook and Instagram)
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
-skills for reports, budgets, diagnosis, creation, media and changes. Each tool's own description
-has the details; follow it.
+skills for reports, budgets, diagnosis, creation, media and changes. Check each tool's inputs with
+`describe_tool`.
 
 ## How Meta is organized
 

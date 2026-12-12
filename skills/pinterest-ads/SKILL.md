@@ -6,8 +6,8 @@ description: Works with Pinterest Ads through the user's Adneuron-connected acco
 # Pinterest Ads
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
-skills for reports, budgets, diagnosis, creation, media and changes. Each tool's own description
-has the details; follow it.
+skills for reports, budgets, diagnosis, creation, media and changes. Check each tool's inputs with
+`describe_tool`.
 
 ## How Pinterest is organized
 
