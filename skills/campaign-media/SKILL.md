@@ -34,8 +34,8 @@ of the same shape.
 1. Show the account and the exact files and their roles, and get the user's explicit yes.
 2. Call the upload tool once. Report each item separately: uploaded (with its ID), failed (with
    the reason), or unconfirmed. Don't call a whole batch ready when only part of it is.
-3. A video may still be processing after upload: check its status with the platform's video status tool (for example
-   `get_meta_video_status` or `get_linkedin_video_status`) and don't
+3. A video may still be processing after upload: on Meta or LinkedIn, check its status with
+   `get_meta_video_status` or `get_linkedin_video_status`, and don't
    upload it again.
 4. If an upload is unconfirmed, it may or may not have applied. Ask the user to check in the
    ad platform before trying again, and read the object back with the platform's list or details tool before anything else; don't resend.
