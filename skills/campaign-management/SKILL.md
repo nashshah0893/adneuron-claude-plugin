@@ -32,14 +32,14 @@ supplies spend authority and makes no change on its own.
    - Done: show the new value the reply read back.
    - Changed since you showed it: nothing was sent; show the current value and ask again.
    - Already in place: say so; nothing else was changed.
-   - Uncertain or failed: say what's known, offer what the reply's `next_step` suggests, and don't repeat
+   - Uncertain or failed: say what's known, read the object back with the platform's list or details tool before anything else; don't resend, and don't repeat
      the change blindly.
-4. A change affects only the object named. Offer the check the reply's `next_step` suggests for related
+4. A change affects only the object named. Then check related
    objects (for example, a resumed campaign whose ad sets are still paused).
 
 ## Do not
 
-- Don't change several objects in one step unless the tool says it does. The LinkedIn and
+- Don't change several objects in one step unless the tool's inputs take several objects. The LinkedIn and
   Pinterest tools that change up to 20 at once show one card first and take one yes for it.
 - Don't apply an Adneuron finding or your own suggestion without the user asking for that
   exact change.

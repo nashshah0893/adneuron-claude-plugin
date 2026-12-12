@@ -5,8 +5,7 @@ description: Helps the user plan and create a new ad campaign on Google, Meta (F
 
 # Create a campaign with the user
 
-Read the Adneuron working rules in this skill's references folder. Use the server's current tools, and offer what each reply's
-`next_step` suggests; this skill never enables a campaign type the server doesn't offer.
+Read the Adneuron working rules in this skill's references folder. Use the server's current tools; this skill never enables a campaign type the server doesn't offer.
 
 ## Choose what to build
 
@@ -52,7 +51,7 @@ Read the Adneuron working rules in this skill's references folder. Use the serve
 
 - Report what the reply says was created, with its IDs and status. Created paused is not
   approved by the platform or serving.
-- If the result is partial or uncertain, say what's known and offer what the reply's `next_step` suggests;
+- If the result is partial or uncertain, say what's known and read the object back with the platform's list or details tool before anything else; don't resend;
   don't create it again to "retry".
 - Turning the campaign on is a separate change: offer it, and if the user wants it, follow the
   `campaign-management` skill (show it, get a yes, then resume).
