@@ -19,8 +19,6 @@ permission to spend.
   and unlinking go through the remove router (`linkedin_remove` runs
   `remove_linkedin_campaign`).
   `research_keywords` and `get_budget_recommendation` run through `google_read`.
-- `find_tools` finds the tool for a request and names its router; `describe_tool` gives a
-  tool's inputs. If a router answers that a tool runs elsewhere, use the router it names.
 
 ## Account and client selection
 
