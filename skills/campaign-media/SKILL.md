@@ -37,7 +37,7 @@ of the same shape.
 3. A video may still be processing after upload: check its status as the reply says and don't
    upload it again.
 4. If an upload is unconfirmed, it may or may not have applied. Ask the user to check in the
-   ad platform before trying again, and follow the reply's `next_step`.
+   ad platform before trying again, and offer what the reply's `next_step` suggests.
 
 ## Use media in ads
 

@@ -32,9 +32,9 @@ supplies spend authority and makes no change on its own.
    - Done: show the new value the reply read back.
    - Changed since you showed it: nothing was sent; show the current value and ask again.
    - Already in place: say so; nothing else was changed.
-   - Uncertain or failed: say what's known, follow the reply's `next_step`, and don't repeat
+   - Uncertain or failed: say what's known, offer what the reply's `next_step` suggests, and don't repeat
      the change blindly.
-4. A change affects only the object named. Follow the reply's `next_step` to check related
+4. A change affects only the object named. Offer the check the reply's `next_step` suggests for related
    objects (for example, a resumed campaign whose ad sets are still paused).
 
 ## Do not

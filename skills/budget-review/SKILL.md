@@ -32,7 +32,7 @@ Read the Adneuron working rules in this skill's references folder before calling
    compare it only with the user's compatible target/currency. No universal healthy-utilization
    bands, fixed 30-day calendar assumption or guarantee that more budget scales results.
 6. If budget ownership or history is unresolved, preserve usable budget data and say pacing is
-   unavailable. Follow any returned refresh guidance; a fresh sync is not a guaranteed repair.
+   unavailable. Offer a refresh if the reply suggests one; a fresh sync is not a guaranteed repair.
 
 ## Answer
 
