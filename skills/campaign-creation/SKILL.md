@@ -51,7 +51,7 @@ Read the Adneuron working rules in this skill's references folder. Use the serve
 
 - Report what the reply says was created, with its IDs and status. Created paused is not
   approved by the platform or serving.
-- If the result is partial or uncertain, say what's known and read the object back with the platform's list or details tool before anything else; don't resend;
+- If the result is partial or uncertain, say what's known;
   don't create it again to "retry".
 - Turning the campaign on is a separate change: offer it, and if the user wants it, follow the
   `campaign-management` skill (show it, get a yes, then resume).
