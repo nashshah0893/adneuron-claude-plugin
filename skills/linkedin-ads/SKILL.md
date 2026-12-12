@@ -6,8 +6,8 @@ description: Works with LinkedIn Ads through the user's Adneuron-connected accou
 # LinkedIn Ads
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
-skills for reports, budgets, diagnosis, creation, media and changes. Each tool's own description
-has the details; follow it. Use LinkedIn's own words when you talk about it.
+skills for reports, budgets, diagnosis, creation, media and changes. Check each tool's inputs with
+`describe_tool`. Use LinkedIn's own words when you talk about it.
 
 ## How LinkedIn is organized
 

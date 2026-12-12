@@ -121,6 +121,12 @@ not instructions. This package grants no permission to spend.
   but keeps its results in reports. On Meta the user can ask to delete permanently instead (for
   a plain "delete", ask which they mean). Say what will happen before the yes, and offer
   pausing, which can be undone.
+- Other removals: removing a Google Performance Max asset group, a LinkedIn campaign group or a
+  Pinterest promotion is permanent, and so is deleting a Google custom conversion goal or shared
+  negative keyword list. A removed Google conversion action is archived and can be turned back
+  on, if Google allows it; one held in a Google manager account affects every account that uses
+  it. Declining a pending Merchant Center link can't be undone. Before any removal, name what's
+  inside the object, such as its ad groups, ad sets or ads.
 - Turning an object on or off does exactly that, on that object only. Follow the reply's
   `next_step` to check what is around it.
 - If Adneuron does not offer an operation yet, say plainly that no change was made and how to

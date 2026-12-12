@@ -7,8 +7,8 @@ description: Works with Google Ads through the user's Adneuron-connected account
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
 skills: `ad-performance-report`, `budget-review`, `performance-diagnosis`, `keyword-planning`,
-`campaign-creation`, `campaign-media` and `campaign-management`. Each tool's own description
-has the details; follow it.
+`campaign-creation`, `campaign-media` and `campaign-management`. Check each tool's inputs with
+`describe_tool`.
 
 ## How Google is organized
 
