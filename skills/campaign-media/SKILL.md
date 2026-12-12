@@ -15,7 +15,7 @@ ad on are separate steps. Say which one is about to happen before it happens.
    (for example `discover_meta_assets`, `list_google_image_library`,
    `list_linkedin_image_library`, `list_amazon_assets`, `list_tiktok_video_library` or
    `list_pinterest_image_library`).
-3. For new media, follow the upload tool's description for what it accepts, such as an existing
+3. For new media, check the upload tool's inputs for what it accepts, such as an existing
    asset ID or media the user attached. If you can't pass the user's media, ask for another form
    the tool accepts or offer an account image. Never invent a hash or asset ID.
 4. When the upload tool offers a check-only mode, use it first to measure size and format and

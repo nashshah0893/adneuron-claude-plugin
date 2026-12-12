@@ -15,8 +15,8 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
    the ad; don't default everyone to purchases.
 2. On Google or Meta, call `select_google_campaign_type` or `select_meta_campaign_type`: they
    list the campaign types Adneuron can create now, what each needs and which tools to call. On
-   LinkedIn, Amazon, TikTok or Pinterest, the platform's skill lists its create tools; read the
-   chosen tool's description for what it needs. Recommend one that fits and say why. If the
+   LinkedIn, Amazon, TikTok or Pinterest, the platform's skill lists its create tools; check the
+   chosen tool's inputs for what it needs. Recommend one that fits and say why. If the
    type the user wants isn't offered, say so; don't switch silently.
 
 ## Draft
@@ -33,7 +33,7 @@ Read the Adneuron working rules in this skill's references folder. Follow the se
 4. Say any default the user hasn't seen. On Google, Meta, LinkedIn, TikTok and Pinterest a
    location left out defaults to the United States, also when adding an ad group, ad set or
    LinkedIn campaign: say so before asking for the yes. Ask any
-   question or notice the create tool's description requires (for example Pinterest's AI
+   question or notice the create tool's inputs ask for (for example Pinterest's AI
    disclosure or LinkedIn's EU political-ads notice) before the yes too.
 
 ## Confirm and create
