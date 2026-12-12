@@ -17,7 +17,7 @@ supplies spend authority and makes no change on its own.
    name; ask only if the user's choice is ambiguous.
 2. Pick the tool that matches the change. Adneuron's tools are named by what they do — for
    example the pause and resume tools for on/off, the update tools for budgets, settings,
-   targeting, keywords and ads, and the remove tools for removal. Find the tool with `find_tools` or the platform skill.
+   targeting, keywords and ads, and the remove tools for removal. The platform skill names the tool.
 3. If no tool covers the change, say so plainly and explain where to make it in the platform's
    own ads manager. Don't substitute a different change.
 
