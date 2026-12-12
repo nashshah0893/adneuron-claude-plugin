@@ -107,5 +107,4 @@ can be sent to LinkedIn or Pinterest and CRM stages to LinkedIn (emails and mobi
 hashed; Pinterest partner IDs as given; a LinkedIn contact list's names, job titles, companies
 and countries go as plain text unless the user picks emails only), and lead form answers from Meta, LinkedIn, TikTok or Pinterest can be read into the
 conversation. Never transfer account data to unrelated services
-without the user's request. [Setup and troubleshooting](https://adneuron.ai/docs/claude) ·
-[Support](https://adneuron.ai/support).
+without the user's request. [Support](https://adneuron.ai/support).

@@ -6,8 +6,7 @@ description: Works with Amazon Ads through the user's Adneuron-connected account
 # Amazon Ads
 
 Read the Adneuron working rules in this skill's references folder. Use this skill with the task
-skills for reports, budgets, diagnosis, creation, media and changes. Check each tool's inputs with
-`describe_tool`.
+skills for reports, budgets, diagnosis, creation, media and changes.
 
 ## How Amazon is organized
 

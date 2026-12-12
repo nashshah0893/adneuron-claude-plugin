@@ -22,7 +22,7 @@ Read the Adneuron working rules in this skill's references folder first.
 
 The Meta, LinkedIn and Pinterest checks read the account's own results. With no account given they return one
 line per account of that platform: let the user pick one. Show their display as it is, then
-the fix choices, and wait for the user to ask for one. Pass the user's target cost per result or ROAS only when
+the fix choices. Pass the user's target cost per result or ROAS only when
 they gave one; never assume a target.
 
 ## Stored findings (`scan_for_waste`)
