@@ -18,7 +18,7 @@ Read the Adneuron working rules in this skill's references folder first.
 4. When useful, call `get_budget_recommendation` for a chosen shortlist (maximum 20 keywords)
    and location. Describe returned Conservative/Moderate/Aggressive tiers as modelled scenarios;
    estimated traffic shares are assumptions, not outcomes or a reason to spend more automatically.
-5. For a new campaign, use `select_google_campaign_type` and its actual supported-family guidance.
+5. For a new campaign, use `select_google_campaign_type` and the campaign types it returns.
    Do not rank unsupported campaign types or promise a full Performance Max lifecycle.
 6. Present a concise keyword table, optional scenario comparison, suggested structure and one
    follow-up. If the user wants to create the campaign, continue with `campaign-creation`
