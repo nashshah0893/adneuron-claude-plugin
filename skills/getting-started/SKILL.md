@@ -1,6 +1,6 @@
 ---
 name: getting-started
-description: Gets a new Adneuron user from sign-up to their first useful answer, based on where they are in setup — no ad account yet, a connection to fix, the first data download running, or ready for a first report. Use when the user is new, has no connected ad account, asks what Adneuron can do, how to start or how to connect Google, Meta (Facebook or Instagram), Amazon, LinkedIn, TikTok or Pinterest. Changes nothing in any ad account.
+description: Gets a new Adneuron user from sign-up to their first useful answer, based on where they are in setup — no ad account yet, a connection to fix, no campaigns yet, or ready for next steps such as finding wasted spend. Use when the user is new, has no connected ad account, asks what Adneuron can do, how to start or how to connect Google, Meta (Facebook or Instagram), Amazon, LinkedIn, TikTok or Pinterest. Changes nothing in any ad account.
 ---
 
 # Getting started with Adneuron
