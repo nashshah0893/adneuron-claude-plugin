@@ -22,7 +22,7 @@ workspace's real state. Its `stage` says where the user is:
 | `next_wins` | Connected | Offer what `offer` names: a first look at results, or the next open step from `steps` |
 | `sample_workspace` | The workspace shows fictional sample data | Say so; to use real ads they switch to their own workspace at adneuron.ai |
 
-Data syncs in the background and reports refresh it as needed: never ask the user to wait
+Data syncs in the background: never ask the user to wait
 for a sync or to run a report before going on.
 
 Lead with `headline` and `next_step` in your own words. Offer one step at a time: the
