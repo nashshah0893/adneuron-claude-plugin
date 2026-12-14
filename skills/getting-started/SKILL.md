@@ -31,8 +31,9 @@ card with buttons, let it; don't repeat the whole checklist in text.
 
 If `next_step` says the plan's calls are used up, say that first: reports and changes wait
 for the reset or an upgrade (`upgrade_url`), and getting started, connecting accounts,
-usage and sync stay free. If `needs_attention` lists accounts, mention them briefly with
-their reconnect link.
+usage and sync stay free. If `needs_attention` lists accounts, mention them briefly: give
+the `reconnect_url` where one is given; for a paused sync without one, offer
+`sync_account_data`.
 
 ## Connect an ad account
 
@@ -43,8 +44,8 @@ their reconnect link.
    `pinterest`; also free).
 3. Say what they'll see: the link opens Adneuron's Ad Accounts page (they sign in to
    Adneuron if asked) with the platform's Connect button picked out. They press Connect, sign
-   in on the platform's own page and choose which ad accounts to share. Google's link goes
-   straight to Google's sign-in.
+   in on the platform's own page and choose which ad accounts to share. The one exception:
+   `connect_account` for Google gives Google's own sign-in link directly.
 4. Connecting changes nothing in their ads. Never ask them to type a password or code into
    the chat.
 5. Meta's Instagram login is for people with no Facebook login, and is in early access: only
@@ -54,9 +55,12 @@ their reconnect link.
 
 ## After that
 
-Once an account is connected, offer the next open step from `steps`, one at a time, each
-with its ready-to-ask `prompt`:
+Once an account is connected, offer what `offer` names (the card's buttons), one step at a
+time. It is a first look at their results ("How are my ads doing?") until a waste check can
+answer, then the next open step from `steps` with its ready-to-ask `prompt`. Never offer a
+step marked `"ready": false`.
 
+- How are my ads doing: follow `ad-performance-report`.
 - Find wasted spend: follow `waste-audit`.
 - Check where the budget should go: follow `budget-review`.
 - Plan a new campaign: follow `campaign-creation`. New campaigns are created paused, and the
