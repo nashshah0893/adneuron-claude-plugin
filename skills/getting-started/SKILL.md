@@ -19,7 +19,7 @@ workspace's real state. Its `stage` says where the user is:
 | `choose_client_accounts` | Only a Google manager account is connected (it has no results of its own) | Offer `list_accessible_customers`, then `retry_url` to add client accounts |
 | `fix_connection` | Accounts are connected, but Adneuron can't read any of them | Say what `needs_attention` says; give its `reconnect_url` as a link |
 | `first_campaign` | The accounts have no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
-| `next_wins` | Connected | Offer the next open step from `steps` |
+| `next_wins` | Connected | Offer what `offer` names: a first look at results, or the next open step from `steps` |
 | `sample_workspace` | The workspace shows fictional sample data | Say so; to use real ads they switch to their own workspace at adneuron.ai |
 
 Data syncs in the background and reports refresh it as needed: never ask the user to wait
