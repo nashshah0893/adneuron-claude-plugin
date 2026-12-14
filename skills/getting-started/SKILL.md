@@ -18,11 +18,12 @@ workspace's real state. Its `stage` says where the user is:
 | `no_ad_account_shared` | They signed in on the platform but ticked no ad account | Give `retry_url`; they connect again and tick at least one account |
 | `choose_client_accounts` | Only a Google manager account is connected (it has no results of its own) | Offer `list_accessible_customers`, then `retry_url` to add client accounts |
 | `fix_connection` | Accounts are connected, but Adneuron can't read any of them | Say what `needs_attention` says; give its `reconnect_url` as a link |
-| `first_sync` | Connected; the first download of the account's data is running | Say it usually takes a few minutes; offer `sync_account_data` to check |
-| `first_campaign` | Data is in, but the accounts have no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
-| `first_report` | Campaigns are in; no report asked for yet | Offer the first report |
-| `next_wins` | Set up | Offer the next open step from `steps` |
+| `first_campaign` | The accounts have no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
+| `next_wins` | Connected | Offer the next open step from `steps` |
 | `sample_workspace` | The workspace shows fictional sample data | Say so; to use real ads they switch to their own workspace at adneuron.ai |
+
+Data syncs in the background and reports refresh it as needed: never ask the user to wait
+for a sync or to run a report before going on.
 
 Lead with `headline` and `next_step` in your own words. Offer one step at a time: the
 user is new, so don't list every tool or every platform's features. Where the reply shows a
@@ -51,16 +52,10 @@ their reconnect link.
 6. ChatGPT Ads can't be connected yet. Say so plainly if asked.
 7. When they say they're done, call `get_started` again to confirm and move on.
 
-## First report
-
-At `first_report`, offer the report the `see_performance` step names (its `prompt`), for
-example how their ads did over the last 30 days. On their yes, follow `ad-performance-report`.
-Reports count toward the plan: on the Free plan, say how many calls `usage` shows are left
-before running several.
-
 ## After that
 
-Offer the next open step from `steps`, one at a time, each with its ready-to-ask `prompt`:
+Once an account is connected, offer the next open step from `steps`, one at a time, each
+with its ready-to-ask `prompt`:
 
 - Find wasted spend: follow `waste-audit`.
 - Check where the budget should go: follow `budget-review`.
@@ -74,5 +69,4 @@ steps are done or the user asks.
 
 - Never make a change from this skill. Every change follows `campaign-management` or
   `campaign-creation`: show the exact change, get the user's yes, then make one call.
-- Never claim a step is done that `get_started` shows as open, or that data is ready while
-  `stage` is `first_sync`.
+- Never claim a step is done that `get_started` shows as open.
