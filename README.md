@@ -22,6 +22,7 @@ ad account). Claude asks for your yes before each change; details are below.
 
 | Skill | Use it for | Example |
 |---|---|---|
+| `getting-started` | Where you are in setup, connecting your first ad account and your first report | I just signed up. Where do I start? |
 | `ad-performance-report` | Account/campaign results, compatible comparisons and readable charts | How did my ads perform last week? |
 | `budget-review` | Budget ownership, compatible spend pacing and user-target scenarios | How are we pacing against this month's budget? |
 | `performance-diagnosis` | Changes, pixel events, selected ad-set learning and creative evidence | Why did results change, and what can we verify? |
@@ -96,7 +97,8 @@ Reports, lookups, suggestions and waste checks change nothing.
 ## Usage, privacy and support
 
 Use `get_usage` for current limits and usage; see [plans](https://adneuron.ai/pricing).
-Adneuron calls can count toward your plan. Reuse results while following necessary continuation
+Adneuron calls can count toward your plan; `get_started`, `connect_account` and `get_usage`
+never do. Reuse results while following necessary continuation
 and recovery; do not bypass a limit or retry an ambiguous write.
 
 The plugin sends requests to Adneuron's hosted service. Confirmed operations can involve
