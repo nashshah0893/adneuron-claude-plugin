@@ -7,6 +7,7 @@ permission to spend.
 
 ## Reaching a tool
 
+- When a connected Adneuron server lists a tool by name, call it directly.
 - Adneuron lists its cross-platform tools by name, such as `list_accounts`,
   `get_performance_summary`, `scan_for_waste` and `explain_change`. Every other tool these
   skills name runs through its platform's router: `google_read`, `meta_read`,

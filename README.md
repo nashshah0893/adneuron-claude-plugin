@@ -57,7 +57,9 @@ Adneuron's own checks (permissions, account access, availability) still apply to
 
 ## What the server's tools can do
 
-The plugin connects to Adneuron's hosted server. Its tools read your ad accounts, and some
+The plugin connects to Adneuron's hosted server at two addresses: `https://mcp.adneuron.ai/mcp`
+(every tool listed by name) and `https://mcp.adneuron.ai/compact/mcp` (the same tools, grouped
+behind routers, as in the Claude directory connector). Its tools read your ad accounts, and some
 of them change them. Claude asks for your explicit yes before each change; the server can't
 see that yes itself.
 
