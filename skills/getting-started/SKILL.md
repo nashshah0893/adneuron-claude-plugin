@@ -19,21 +19,21 @@ workspace's real state. Its `stage` says where the user is:
 | `choose_client_accounts` | Only a Google manager account is connected (it has no results of its own) | Offer `list_accessible_customers`, then `retry_url` to add client accounts |
 | `fix_connection` | Accounts are connected, but Adneuron can't read any of them | Say what `needs_attention` says; give its `reconnect_url` as a link |
 | `first_campaign` | The accounts have no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
-| `next_wins` | Connected | Offer what `offer` names: a first look at results, or the next open step from `steps` |
+| `next_wins` | Connected | Offer the step `offer` names (see After that) |
 | `sample_workspace` | The workspace shows fictional sample data | Say so; to use real ads they switch to their own workspace at adneuron.ai |
 
 Data syncs in the background: never ask the user to wait
 for a sync or to run a report before going on.
 
-Lead with `headline` and `next_step` in your own words. Offer one step at a time: the
+Say where they are in your own words, from the table above. Offer one step at a time: the
 user is new, so don't list every tool or every platform's features. Where the reply shows a
 card with buttons, let it; don't repeat the whole checklist in text.
 
-If `next_step` says the plan's calls are used up, say that first: reports and changes wait
-for the reset or an upgrade (`upgrade_url`), and getting started, connecting accounts,
-usage and sync stay free. If `needs_attention` lists accounts, mention them briefly: give
-the `reconnect_url` where one is given; for a paused sync without one, offer
-`sync_account_data`.
+If the reply has `upgrade_url`, the plan's calls for this period are used up: say that
+first. Reports and changes wait for the reset or an upgrade (`upgrade_url`); getting
+started, connecting accounts, usage and sync stay free. If `needs_attention` lists accounts,
+mention them briefly: give the `reconnect_url` where one is given; for a paused sync without
+one, offer `sync_account_data`.
 
 ## Connect an ad account
 
@@ -55,16 +55,19 @@ the `reconnect_url` where one is given; for a paused sync without one, offer
 
 ## After that
 
-Once an account is connected, offer what `offer` names (the card's buttons), one step at a
-time. It is a first look at their results ("How are my ads doing?") until a waste check can
-answer, then the next open step from `steps` with its ready-to-ask `prompt`. Never offer a
-step marked `"ready": false`.
+Once an account is connected, offer the one step `offer` names, one step at a time:
 
-- How are my ads doing: follow `ad-performance-report`.
-- Find wasted spend: follow `waste-audit`.
-- Check where the budget should go: follow `budget-review`.
-- Plan a new campaign: follow `campaign-creation`. New campaigns are created paused, and the
-  user sees the full plan before anything is created.
+| `offer` | Offer | Then follow |
+|---|---|---|
+| `see_performance` | A first look at their results: how their ads are doing | `ad-performance-report` |
+| `find_waste` | Finding wasted spend | `waste-audit` |
+| `check_budgets` | Checking where the budget should go | `budget-review` |
+| `create_campaign` | Planning a new campaign | `campaign-creation` |
+| `all_done` | Every step is done: connecting another platform, or ask what they want to work on | — |
+| `out_of_calls` | The plans (`upgrade_url`); see above | — |
+
+Never offer a step in `steps` marked `"done": true` or `"ready": false`. New campaigns are
+created paused, and the user sees the full plan before anything is created.
 
 `connect_another` lists platforms not connected yet; mention it once, briefly, when the
 steps are done or the user asks.
