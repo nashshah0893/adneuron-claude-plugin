@@ -13,8 +13,8 @@ ad account). Claude asks for your yes before each change; details are below.
 
 ## Requirements
 
-- An Adneuron account and a connected Google, Meta, LinkedIn, Amazon, TikTok or Pinterest ad
-  account for native operations.
+- An Adneuron account. Reports and changes need a connected Google, Meta, LinkedIn, Amazon,
+  TikTok or Pinterest ad account; `getting-started` helps connect one.
 - An eligible Claude surface and any organization approval required for its plugins/connectors.
 - The exact account permissions, selected assets and operation availability returned by Adneuron.
 
@@ -22,7 +22,7 @@ ad account). Claude asks for your yes before each change; details are below.
 
 | Skill | Use it for | Example |
 |---|---|---|
-| `getting-started` | Where you are in setup, connecting your first ad account and your first report | I just signed up. Where do I start? |
+| `getting-started` | Where you are in setup: connecting or fixing an ad account, a Google manager's client accounts, then a first step such as a report, a waste check, a budget check or a first campaign | I just signed up. Where do I start? |
 | `ad-performance-report` | Account/campaign results, compatible comparisons and readable charts | How did my ads perform last week? |
 | `budget-review` | Budget ownership, compatible spend pacing and user-target scenarios | How are we pacing against this month's budget? |
 | `performance-diagnosis` | Changes, pixel events, selected ad-set learning and creative evidence | Why did results change, and what can we verify? |

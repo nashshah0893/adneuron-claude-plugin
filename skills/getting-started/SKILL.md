@@ -5,7 +5,9 @@ description: Gets a new Adneuron user from sign-up to their first useful answer,
 
 # Getting started with Adneuron
 
-Read the Adneuron working rules in this skill's references folder first.
+Read the Adneuron working rules in this skill's references folder first. One exception to
+them: in this skill, the first call is `get_started`, not `list_accounts`, because it also
+answers when no account is connected yet.
 
 ## Find where the user is
 
@@ -17,8 +19,8 @@ workspace's real state. Its `stage` says where the user is:
 | `connect_account` | No ad account connected yet | Connect one (below) |
 | `no_ad_account_shared` | They signed in on the platform but ticked no ad account | Give `retry_url`; they connect again and tick at least one account |
 | `choose_client_accounts` | Only a Google manager account is connected (it has no results of its own) | Offer `list_accessible_customers`, then `retry_url` to add client accounts |
-| `fix_connection` | Accounts are connected, but Adneuron can't read any of them | Say what `needs_attention` says; give its `reconnect_url` as a link |
-| `first_campaign` | The accounts have no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
+| `fix_connection` | Accounts are connected, but Adneuron can't read any of them | Say what `needs_attention` says; give its `reconnect_url` as a link where one is given; for a paused sync without one, offer `sync_account_data` |
+| `first_campaign` | An account's first download has finished and it has no campaigns yet | Offer to plan the first campaign (`campaign-creation`) |
 | `next_wins` | Connected | Offer the step `offer` names (see After that) |
 | `sample_workspace` | The workspace shows fictional sample data | Say so; to use real ads they switch to their own workspace at adneuron.ai |
 
@@ -55,7 +57,9 @@ one, offer `sync_account_data`.
 
 ## After that
 
-Once an account is connected, offer the one step `offer` names, one step at a time:
+When `stage` is `next_wins`, or the reply has `offer` set to `out_of_calls`, offer the one
+step `offer` names, one step at a time. Every other stage has no `offer`: do what the stage
+table says for it.
 
 | `offer` | Offer | Then follow |
 |---|---|---|
