@@ -1,12 +1,13 @@
 {
   "name": "adneuron",
   "displayName": "Adneuron Ads Agent",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Google, Meta, LinkedIn, Amazon, TikTok and Pinterest ads in Claude: reports, budgets and campaign changes. Claude asks before its tools send, publish, delete or change access; none make payments.",
   "author": {
     "name": "Adneuron"
   },
   "homepage": "https://adneuron.ai",
+  "icon": ".claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "advertising",
@@ -26,5 +27,8 @@
     "keywords",
     "reporting"
   ],
-  "privacyPolicyUrl": "https://adneuron.ai/privacy"
+  "privacyPolicyUrl": "https://adneuron.ai/privacy",
+  "termsOfServiceUrl": "https://adneuron.ai/terms",
+  "supportUrl": "https://adneuron.ai/support",
+  "documentationUrl": "https://adneuron.ai/docs/claude"
 }
