@@ -7,6 +7,7 @@
     "name": "Adneuron"
   },
   "homepage": "https://adneuron.ai",
+  "icon": ".claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "advertising",
