@@ -66,8 +66,9 @@ explicit yes before each change; the server can't see that yes itself.
 Updating from 0.7.2 or 0.7.3: `adneuron-compact` stays as it was, and the second connector,
 `adneuron` (every tool listed by name), is removed. If you had signed in only to `adneuron`, sign
 in to `adneuron-compact` once. "Don't ask again" choices saved for `adneuron`'s tools don't carry
-over; allowing one of the read, create, update or remove tools covers every tool it runs. Updating from 0.7.0 or earlier: the connector is now named `adneuron-compact`, so Claude may
-ask you to sign in to Adneuron once more.
+over; allowing one of the read, create, update or remove tools covers every tool it runs.
+Updating from 0.7.0 or earlier: the connector is now named `adneuron-compact`, so Claude may ask
+you to sign in to Adneuron once more.
 
 - **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
   Instagram post; copy a campaign; create lead forms, audiences, pixels, conversion tags,
