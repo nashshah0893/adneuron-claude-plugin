@@ -14,6 +14,9 @@ permission to spend.
   `linkedin_read`, `amazon_read`, `tiktok_read` or `pinterest_read` for reads, and the
   platform's create, update or remove router for changes. Call the router with `tool_name`
   set to the named tool and `arguments` set to its inputs.
+- A router's own inputs show only `tool_name` and `arguments`. Before calling a routed tool,
+  get its current inputs from `describe_tool`; use `find_tools` to find the tool for a request
+  when these skills don't name one.
 - Create and add, upload, duplicate (copy) and linking Merchant Center go through the create
   router (for example `meta_create` runs `create_meta_image_campaign`); update, pause, resume
   and set go through the update router (`google_update` runs `pause_google_campaign`); remove
