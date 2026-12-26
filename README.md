@@ -57,10 +57,10 @@ Adneuron's own checks (permissions, account access, availability) still apply to
 
 ## What the server's tools can do
 
-The plugin connects to Adneuron's hosted server at two addresses: `https://mcp.adneuron.ai/mcp`
-(every tool listed by name) and `https://mcp.adneuron.ai/compact/mcp` (the same tools, grouped
-behind routers, as in the Claude directory connector). Its tools read your ad accounts, and some
-of them change them. Claude asks for your explicit yes before each change; the server can't
+The plugin connects to Adneuron's hosted server at `https://mcp.adneuron.ai/compact/mcp`, the
+same server as the Adneuron connector in the Claude directory. It lists the cross-platform tools
+by name and reaches every platform tool through that platform's read, create, update and remove
+tools. Its tools read your ad accounts, and some of them change them. Claude asks for your explicit yes before each change; the server can't
 see that yes itself.
 
 - **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
