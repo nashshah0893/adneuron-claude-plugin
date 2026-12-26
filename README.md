@@ -57,18 +57,16 @@ Adneuron's own checks (permissions, account access, availability) still apply to
 
 ## What the server's tools can do
 
-The plugin has one connector, `adneuron-compact`, at `https://mcp.adneuron.ai/compact/mcp`, the
+The plugin has one connector, `Adneuron`, at `https://mcp.adneuron.ai/compact/mcp`, the
 same server as the Adneuron connector in the Claude directory. It lists the cross-platform tools
 by name and reaches every platform tool through that platform's read, create, update and remove
 tools. Its tools read your ad accounts, and some of them change them. Claude asks for your
 explicit yes before each change; the server can't see that yes itself.
 
-Updating from 0.7.2 or 0.7.3: `adneuron-compact` stays as it was, and the second connector,
-`adneuron` (every tool listed by name), is removed. If you had signed in only to `adneuron`, sign
-in to `adneuron-compact` once. "Don't ask again" choices saved for `adneuron`'s tools don't carry
-over; allowing one of the read, create, update or remove tools covers every tool it runs.
-Updating from 0.7.0 or earlier: the connector is now named `adneuron-compact`, so Claude may ask
-you to sign in to Adneuron once more.
+Updating from any earlier version: the plugin's connector is now named `Adneuron`, so Claude
+asks you to sign in to Adneuron once more. "Don't ask again" choices saved for an earlier
+connector's tools don't carry over; allowing one of the read, create, update or remove tools covers
+every tool it runs.
 
 - **Publish:** create campaigns, ad groups, ad sets and ads; boost an existing Facebook or
   Instagram post; copy a campaign; create lead forms, audiences, pixels, conversion tags,
