@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "adneuron": {
+    "adneuron-compact": {
       "type": "http",
       "url": "https://mcp.adneuron.ai/compact/mcp"
     }
