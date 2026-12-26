@@ -64,7 +64,7 @@ tools. Its tools read your ad accounts, and some of them change them. Claude ask
 explicit yes before each change; the server can't see that yes itself.
 
 Updating from any earlier version: the plugin's connector is now named `Adneuron`, so Claude
-asks you to sign in to Adneuron once more. "Don't ask again" choices saved for an earlier
+may ask you to sign in to Adneuron once more. "Don't ask again" choices saved for an earlier
 connector's tools don't carry over; allowing one of the read, create, update or remove tools covers
 every tool it runs.
 
